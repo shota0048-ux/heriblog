@@ -2,6 +2,7 @@
 title: '航空大学校がヘリの操縦教官を募集——同じ日に訓練機2機とFTDの入札も出た'
 description: '航空大学校が令和8年11月19日、回転翼航空機の操縦教官（契約職員）の募集を出しました。応募資格は事業用（陸上多発タービン）・計器飛行証明・機長250時間など。同じ日に回転翼訓練機2機とFTD1基の入札公告も出ています。8月の飛行機の教官募集と並べると、何が違うのかがはっきり見えます。'
 pubDate: '2026-11-21'
+updatedDate: '2026-12-16'
 category: '資格・訓練'
 heroImage: '../../assets/posts/kodai-rotor-instructor-hero.jpg'
 ---
@@ -11,6 +12,8 @@ heroImage: '../../assets/posts/kodai-rotor-instructor-hero.jpg'
 それが、<strong>令和8年11月19日付で出ました</strong>。「航空大学校回転翼航空機操縦教官（契約職員）の募集について」です。
 
 しかも同じ日に、<strong>「航空大学校回転翼訓練機2機及びFTD1基の調達」の入札公告</strong>も出ています。人と機材が、同じ日に動き出したことになります。
+
+<strong>【2026年12月16日追記】</strong>公益社団法人日本航空機操縦士協会（JAPA）のウェブサイトでも、トップページの「採用情報」欄に、11月19日付で同じ募集要項が掲載されています（[PDF](https://www.japa.or.jp/wp-content/uploads/2026/11/e4b6cf7684f77d84761b23057dedebb5.pdf)）。航空大学校のサイトに載っている要項と見比べましたが、本文は一字一句同じでした。航空大学校のサイトだけでなく、現役の操縦士が集まる協会の求人欄にも出ているので、ふだん航空大学校のサイトを見ない人の目にも届きやすくなっています。<strong>締切は12月18日（金）必着</strong>です。郵送だと日数がかかるので、応募を考えている人は急いだほうがいいです。
 
 ## 募集の中身
 
@@ -191,7 +194,8 @@ heroImage: '../../assets/posts/kodai-rotor-instructor-hero.jpg'
 
 **出典**
 
-- 独立行政法人航空大学校「航空大学校回転翼航空機操縦教官（契約職員）の募集について」（令和8年11月19日） [https://www.kouku-dai.ac.jp/cgi-bin/upload/1917_kaitennyokubosyuu_261119.pdf](https://www.kouku-dai.ac.jp/cgi-bin/upload/1917_kaitennyokubosyuu_261119.pdf)（日本航空機操縦士協会のサイトにも同じ内容が掲載）
+- 独立行政法人航空大学校「航空大学校回転翼航空機操縦教官（契約職員）の募集について」（令和8年11月19日） [https://www.kouku-dai.ac.jp/cgi-bin/upload/1917_kaitennyokubosyuu_261119.pdf](https://www.kouku-dai.ac.jp/cgi-bin/upload/1917_kaitennyokubosyuu_261119.pdf)
+- 公益社団法人日本航空機操縦士協会「採用情報」掲載の同じ募集要項（2026年11月19日掲載） [https://www.japa.or.jp/wp-content/uploads/2026/11/e4b6cf7684f77d84761b23057dedebb5.pdf](https://www.japa.or.jp/wp-content/uploads/2026/11/e4b6cf7684f77d84761b23057dedebb5.pdf)
 - 独立行政法人航空大学校「入札公告 航空大学校回転翼訓練機2機及びFTD1基の調達」（令和8年11月19日、空大会第280号） [https://www.kouku-dai.ac.jp/kaikei/nyuusatukoukoku08-42.pdf](https://www.kouku-dai.ac.jp/kaikei/nyuusatukoukoku08-42.pdf)
 - 独立行政法人航空大学校「入札経過調書」（訓練機及びシミュレータ等に関する基礎調査／訓練拠点に関する基礎調査） [https://www.kouku-dai.ac.jp/kaikei/nyuusatukekka08-34.pdf](https://www.kouku-dai.ac.jp/kaikei/nyuusatukekka08-34.pdf)、[https://www.kouku-dai.ac.jp/kaikei/nyuusatukekka08-35.pdf](https://www.kouku-dai.ac.jp/kaikei/nyuusatukekka08-35.pdf)
 - 独立行政法人航空大学校「航空大学校操縦教官（契約職員）の募集について」（令和8年8月3日） [https://www.kouku-dai.ac.jp/cgi-bin/upload/1888_R8.8.3_1gokeiyakushokuinboshu.pdf](https://www.kouku-dai.ac.jp/cgi-bin/upload/1888_R8.8.3_1gokeiyakushokuinboshu.pdf)
