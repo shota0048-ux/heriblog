@@ -1,0 +1,51 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import HeliNews from '../components/HeliNews.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="ja">
+	<head>
+		<BaseHead title={`ヘリのニュース | ${SITE_TITLE}`} description="ヘリコプターに関するニュースの見出しを、自動で集めて一覧にしています。" />
+		<style>
+			main {
+				max-width: 760px;
+				margin: 0 auto;
+				padding: 3rem 1.5rem 4rem;
+			}
+			.page-title {
+				font-family: var(--font-serif);
+				font-size: 2rem;
+				margin: 0 0 0.3em;
+				color: var(--color-primary);
+				text-align: center;
+			}
+			.page-sub {
+				color: var(--color-text-muted);
+				text-align: center;
+				margin-bottom: 2rem;
+				font-size: 0.95rem;
+			}
+			@media (max-width: 720px) {
+				main {
+					padding: 1.8rem 1rem 3rem;
+				}
+				.page-title {
+					font-size: 1.5rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1 class="page-title">ヘリのニュース</h1>
+			<p class="page-sub">直近7日間の、ヘリコプターに関するニュースの見出しです。</p>
+			<HeliNews />
+		</main>
+		<Footer />
+	</body>
+</html>

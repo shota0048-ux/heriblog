@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import HeliNews from '../components/HeliNews.astro';
 import PostGrid from '../components/PostGrid.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 import { SERIES } from '../data/series';
@@ -321,6 +322,12 @@ const tags = Object.entries(tagCounts)
 				<h2 class="section-title">最新の記事</h2>
 				<p class="section-sub">直近の更新</p>
 				<PostGrid posts={latest} />
+			</section>
+
+			<section class="block">
+				<h2 class="section-title">ヘリのニュース</h2>
+				<p class="section-sub">報道各社の見出しを自動で集めています</p>
+				<HeliNews limit={6} more />
 			</section>
 
 			{featured.length > 0 && (

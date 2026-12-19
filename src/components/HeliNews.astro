@@ -1,0 +1,138 @@
+---
+// ヘリ関連ニュースの見出し一覧（/api/heli-news から読み込む）
+interface Props {
+	limit?: number;
+	more?: boolean;
+}
+const { limit = 60, more = false } = Astro.props;
+---
+
+<div class="heli-news" data-heli-news data-limit={limit}>
+	<ul class="hn-list">
+		<li class="hn-status">ニュースを読み込み中…</li>
+	</ul>
+	<p class="hn-note">
+		Googleニュースから、見出しに「ヘリ」を含む記事を自動で集めています（1時間ごとに更新）。リンク先は各報道機関のサイトです。ヘリと関係の薄い記事が混ざることがあります。<span class="hn-updated"></span>
+	</p>
+	{more && <p class="hn-more"><a href="/news/">ヘリのニュースをもっと見る →</a></p>}
+</div>
+
+<style>
+	.heli-news {
+		background: var(--color-surface);
+		border: 1px solid var(--color-border);
+		border-radius: 12px;
+		padding: 0.4rem 1.4rem 1rem;
+	}
+	.hn-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.hn-list :global(li) {
+		border-top: 1px dashed var(--color-border);
+		padding: 0.75rem 0;
+	}
+	.hn-list :global(li:first-child) {
+		border-top: none;
+	}
+	.hn-list :global(a) {
+		color: var(--color-text);
+		text-decoration: none;
+		font-size: 0.95rem;
+		line-height: 1.55;
+		font-weight: 500;
+	}
+	.hn-list :global(a:hover) {
+		color: var(--color-accent);
+		text-decoration: underline;
+	}
+	.hn-list :global(.hn-meta) {
+		display: block;
+		margin-top: 0.2rem;
+		font-size: 0.78rem;
+		color: var(--color-text-muted);
+	}
+	.hn-list :global(.hn-date) {
+		color: var(--color-accent);
+		font-weight: 600;
+		margin-right: 0.6em;
+	}
+	.hn-list :global(.hn-status) {
+		color: var(--color-text-muted);
+		font-size: 0.9rem;
+	}
+	.hn-note {
+		margin: 0.8rem 0 0;
+		font-size: 0.75rem;
+		line-height: 1.6;
+		color: var(--color-text-muted);
+	}
+	.hn-more {
+		text-align: right;
+		margin: 0.6rem 0 0;
+	}
+	.hn-more a {
+		color: var(--color-accent);
+		text-decoration: none;
+		font-size: 0.9rem;
+	}
+	.hn-more a:hover {
+		text-decoration: underline;
+	}
+	@media (max-width: 720px) {
+		.heli-news {
+			padding: 0.3rem 1rem 0.9rem;
+		}
+		.hn-list :global(a) {
+			font-size: 0.9rem;
+		}
+	}
+</style>
+
+<script>
+	const fmt = new Intl.DateTimeFormat('ja-JP', {
+		timeZone: 'Asia/Tokyo',
+		month: 'numeric',
+		day: 'numeric',
+		hour: '2-digit',
+		minute: '2-digit',
+	});
+
+	function el(tag: string, cls?: string, text?: string) {
+		const e = document.createElement(tag);
+		if (cls) e.className = cls;
+		if (text) e.textContent = text;
+		return e;
+	}
+
+	async function load(box: HTMLElement) {
+		const list = box.querySelector('.hn-list')!;
+		const limit = Number(box.dataset.limit) || 60;
+		try {
+			const res = await fetch('/api/heli-news');
+			const data = await res.json();
+			list.replaceChildren();
+			if (!data.items?.length) {
+				list.append(el('li', 'hn-status', 'いまはニュースを取得できません。時間をおいて開き直してください。'));
+				return;
+			}
+			for (const it of data.items.slice(0, limit)) {
+				const li = el('li');
+				const a = el('a', '', it.title) as HTMLAnchorElement;
+				a.href = it.link;
+				a.target = '_blank';
+				a.rel = 'noopener nofollow';
+				const meta = el('span', 'hn-meta');
+				meta.append(el('span', 'hn-date', fmt.format(it.time)), document.createTextNode(it.source + (it.others ? `（ほか${it.others}件）` : '')));
+				li.append(a, meta);
+				list.append(li);
+			}
+			if (data.updated) box.querySelector('.hn-updated')!.textContent = `最終取得：${fmt.format(data.updated)}`;
+		} catch {
+			list.replaceChildren(el('li', 'hn-status', 'いまはニュースを取得できません。時間をおいて開き直してください。'));
+		}
+	}
+
+	document.querySelectorAll<HTMLElement>('[data-heli-news]').forEach(load);
+</script>
