@@ -6,8 +6,8 @@ const QUERIES = ['ヘリコプター', 'ドクターヘリ', '防災ヘリ', '�
 const WINDOW = '7d';
 const MAX_ITEMS = 60;
 const FRESH_SEC = 3600; // 1時間ごとに取り直す
-const STALE_SEC = 7 * 86400; // 取得に失敗したときは最大7日前の結果を出す
-const RETRY_SEC = 600; // 失敗したあと、次に取りに行くまでの間隔
+const STALE_SEC = 7 * 86400; // これまでに集めた一覧を保存しておく期間
+const RETRY_SEC = 600; // Google が取れなかったとき、次に取りに行くまでの間隔
 
 // 見出しに「ヘリ」を含むが別の意味の語
 const EXCLUDE = /ヘリウム|ヘリオス|ヘリテージ|ヘリックス|ヘリコバクター|ヘリンボーン|機材一覧|登録日|航空フォト|＜画像|<画像|コード・ブルー|見逃し|ドラマ|社ヘリから/;
@@ -89,9 +89,6 @@ function similar(a, b) {
 	return inter / small >= 0.6;
 }
 
-// 1回の検索にまとめる（アクセス回数を減らす）。失敗したら語ごとの検索も試し、取れた分を使う
-// 括弧でくくると Google ニュースはほとんど返さないので、語の間の空白を詰めて OR でつなぐ（FEEDS 参照）
-
 async function fetchFeed(q) {
 	const url = `https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:${WINDOW}`)}&hl=ja&gl=JP&ceid=JP:ja`;
 	const res = await fetch(url, {
@@ -101,26 +98,41 @@ async function fetchFeed(q) {
 	return parse(await res.text());
 }
 
-// 一度にたくさん問い合わせると Google に一時的に断られるので、2本だけを順番に取る
-// 1本目：「ヘリコプター」単独（新しい記事が最も多く取れる）。2本目：残りの語をまとめて
-const FEEDS = [QUERIES[0], QUERIES.slice(1).map((q) => q.replace(/\s+/g, '')).join(' OR ')];
-
+// Google は一度にたくさん問い合わせると断られるので、2本だけを順番に取る
+// 1本目：「ヘリコプター」単独（新しい記事が最も多く取れる）
+// 2本目：残りの語をまとめて（括弧でくくるとほとんど返らないので、空白を詰めて OR でつなぐ）
+const GOOGLE_FEEDS = [QUERIES[0], QUERIES.slice(1).map((q) => q.replace(/\s+/g, '')).join(' OR ')];
 const BING_FEEDS = ['ヘリコプター', 'ドクターヘリ OR 防災ヘリ OR 消防ヘリ'];
 const WEEK_MS = 7 * 86400 * 1000;
 
-async function collect() {
-	const results = [];
-	const jobs = [...FEEDS.map((q) => () => fetchFeed(q)), ...BING_FEEDS.map((q) => () => fetchBing(q))];
-	for (const job of jobs) {
+// 新しく取れた見出しを集める。google: Google から1本でも取れたか
+async function fetchAll() {
+	const raw = [];
+	let google = false;
+	for (const q of GOOGLE_FEEDS) {
 		try {
-			results.push(await job());
+			raw.push(...(await fetchFeed(q)));
+			google = true;
 		} catch {
 			// 取れた分だけ使う
 		}
 	}
-	if (!results.flat().length) throw new Error('news unavailable');
+	for (const q of BING_FEEDS) {
+		try {
+			raw.push(...(await fetchBing(q)));
+		} catch {
+			// 取れた分だけ使う
+		}
+	}
+	return { raw, google };
+}
+
+// 絞り込み・重複のまとめ・並べ替え。前回の一覧（others は配信元名の配列）も一緒に渡せる
+function build(list) {
 	const since = Date.now() - WEEK_MS;
-	const all = results.flat().filter((it) => it.time >= since && it.title.includes('ヘリ') && !EXCLUDE.test(it.title) && !EXCLUDE_SOURCE.test(it.source));
+	const all = list.filter(
+		(it) => it.time >= since && it.title.includes('ヘリ') && !EXCLUDE.test(it.title) && !EXCLUDE_SOURCE.test(it.source),
+	);
 	all.sort((a, b) => a.time - b.time); // 古い順に見て、最初に出た配信元を基本にする
 
 	const kept = [];
@@ -128,24 +140,22 @@ async function collect() {
 		const g = grams(norm(it.title));
 		const dup = kept.find((k) => k.link === it.link || similar(k.g, g));
 		if (!dup) {
-			kept.push({ ...it, g, others: [] });
+			kept.push({ title: it.title, source: it.source, link: it.link, time: it.time, g, others: [...(it.others || [])] });
 			continue;
 		}
-		if (dup.link === it.link || dup.source === it.source || dup.others.includes(it.source)) continue;
+		const names = [it.source, ...(it.others || [])].filter((n) => n && n !== dup.source && !dup.others.includes(n));
 		// まとめサイトより元の配信元を表に出す
 		if (AGGREGATORS.test(dup.source) && !AGGREGATORS.test(it.source)) {
+			names.shift();
 			dup.others.push(dup.source);
 			Object.assign(dup, { title: it.title, source: it.source, link: it.link });
-		} else {
-			dup.others.push(it.source);
 		}
+		dup.others.push(...names.filter((n) => n !== dup.source && !dup.others.includes(n)));
 	}
-	if (!kept.length) throw new Error('no items');
-	const items = kept
+	return kept
 		.sort((a, b) => b.time - a.time)
 		.slice(0, MAX_ITEMS)
-		.map(({ title, source, link, time, others }) => ({ title, source, link, time, others: others.length }));
-	return { updated: Date.now(), items };
+		.map(({ title, source, link, time, others }) => ({ title, source, link, time, others }));
 }
 
 function json(body, maxAge) {
@@ -157,29 +167,40 @@ function json(body, maxAge) {
 	});
 }
 
+// 画面に渡す形（others は件数にする）
+function view(data) {
+	return { updated: data.updated, items: data.items.map((it) => ({ ...it, others: it.others.length })) };
+}
+
 export async function onRequestGet(context) {
 	const cache = typeof caches !== 'undefined' ? caches.default : null;
 	const origin = new URL(context.request.url).origin;
-	const freshKey = new Request(`${origin}/api/heli-news?v=fresh5`);
-	const staleKey = new Request(`${origin}/api/heli-news?v=stale5`);
+	const freshKey = new Request(`${origin}/api/heli-news?v=fresh6`);
+	const storeKey = new Request(`${origin}/api/heli-news?v=store6`); // これまでに集めた一覧（7日分）
 
 	if (cache) {
 		const hit = await cache.match(freshKey);
 		if (hit) return hit;
 	}
-	try {
-		const data = await collect();
-		if (cache) {
-			context.waitUntil(
-				Promise.all([cache.put(freshKey, json(data, FRESH_SEC)), cache.put(staleKey, json(data, STALE_SEC))]),
-			);
-		}
-		return json(data, 600);
-	} catch {
-		// 取れなかったときは前回の結果を出し、10分間は取りに行かない
-		const old = cache ? await cache.match(staleKey) : null;
-		const data = old ? await old.json() : { updated: null, items: [], error: 'unavailable' };
-		if (cache) context.waitUntil(cache.put(freshKey, json(data, RETRY_SEC)));
-		return json(data, 300);
+
+	const prevRes = cache ? await cache.match(storeKey) : null;
+	const prev = prevRes ? await prevRes.json() : null;
+	const { raw, google } = await fetchAll();
+	const items = build([...(prev?.items || []), ...raw]);
+
+	if (!items.length) {
+		const empty = { updated: null, items: [], error: 'unavailable' };
+		if (cache) context.waitUntil(cache.put(freshKey, json(empty, RETRY_SEC)));
+		return json(empty, 60);
 	}
+
+	const data = { updated: raw.length ? Date.now() : prev?.updated ?? null, items };
+	// Google が取れなかったときは、10分後にまた取りに行く
+	const ttl = google ? FRESH_SEC : RETRY_SEC;
+	if (cache) {
+		context.waitUntil(
+			Promise.all([cache.put(freshKey, json(view(data), ttl)), cache.put(storeKey, json(data, STALE_SEC))]),
+		);
+	}
+	return json(view(data), Math.min(ttl, 600));
 }
