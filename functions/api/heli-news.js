@@ -5,7 +5,8 @@
 const QUERIES = ['ヘリコプター', 'ドクターヘリ', '防災ヘリ', '消防ヘリ', 'ヘリ 事故', 'ヘリ 不時着'];
 const WINDOW = '7d';
 const MAX_ITEMS = 60;
-const FRESH_SEC = 3600; // 1時間ごとに取り直す
+// 取り直す時刻（日本時間）。朝7時と夕方5時
+const UPDATE_HOURS_JST = [7, 17];
 const STALE_SEC = 7 * 86400; // これまでに集めた一覧を保存しておく期間
 const RETRY_SEC = 600; // Google が取れなかったとき、次に取りに行くまでの間隔
 
@@ -105,6 +106,15 @@ const GOOGLE_FEEDS = [QUERIES[0], QUERIES.slice(1).map((q) => q.replace(/\s+/g, 
 const BING_FEEDS = ['ヘリコプター', 'ドクターヘリ OR 防災ヘリ OR 消防ヘリ'];
 const WEEK_MS = 7 * 86400 * 1000;
 
+// 次の更新時刻までの秒数
+function secondsToNextUpdate(now = Date.now()) {
+	const JST = 9 * 3600 * 1000;
+	const day = Math.floor((now + JST) / 86400000) * 86400000 - JST; // 日本時間の0時
+	const times = [0, 1].flatMap((d) => UPDATE_HOURS_JST.map((h) => day + d * 86400000 + h * 3600000));
+	const next = times.find((t) => t > now);
+	return Math.max(60, Math.ceil((next - now) / 1000));
+}
+
 // 新しく取れた見出しを集める。google: Google から1本でも取れたか
 async function fetchAll() {
 	const raw = [];
@@ -175,7 +185,7 @@ function view(data) {
 export async function onRequestGet(context) {
 	const cache = typeof caches !== 'undefined' ? caches.default : null;
 	const origin = new URL(context.request.url).origin;
-	const freshKey = new Request(`${origin}/api/heli-news?v=fresh6`);
+	const freshKey = new Request(`${origin}/api/heli-news?v=fresh7`);
 	const storeKey = new Request(`${origin}/api/heli-news?v=store6`); // これまでに集めた一覧（7日分）
 
 	if (cache) {
@@ -195,8 +205,9 @@ export async function onRequestGet(context) {
 	}
 
 	const data = { updated: raw.length ? Date.now() : prev?.updated ?? null, items };
-	// Google が取れなかったときは、10分後にまた取りに行く
-	const ttl = google ? FRESH_SEC : RETRY_SEC;
+	// 次の更新時刻まで同じ一覧を出す。Google が取れなかったときは、10分後にまた取りに行く
+	const untilNext = secondsToNextUpdate();
+	const ttl = google ? untilNext : Math.min(RETRY_SEC, untilNext);
 	if (cache) {
 		context.waitUntil(
 			Promise.all([cache.put(freshKey, json(view(data), ttl)), cache.put(storeKey, json(data, STALE_SEC))]),
