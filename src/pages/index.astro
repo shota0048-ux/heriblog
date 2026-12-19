@@ -1,6 +1,8 @@
 ---
+import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
+import FormattedDate from '../components/FormattedDate.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import HeliNews from '../components/HeliNews.astro';
@@ -152,6 +154,125 @@ const tags = Object.entries(tagCounts)
 				margin: 0 0 1.6rem;
 			}
 
+			/* 最新の記事（コンパクト）とヘリのニュースを横並びに */
+			.top-row {
+				display: grid;
+				grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+				gap: 2.2rem;
+				align-items: start;
+			}
+			.latest-list {
+				list-style: none;
+				margin: 0;
+				padding: 0;
+				display: grid;
+				gap: 0.8rem;
+			}
+			.latest-list a {
+				display: flex;
+				gap: 0.9rem;
+				align-items: flex-start;
+				background: var(--color-surface);
+				border: 1px solid var(--color-border);
+				border-radius: 12px;
+				padding: 0.7rem;
+				text-decoration: none;
+				transition: border-color 0.15s, transform 0.15s;
+			}
+			.latest-list a:hover {
+				border-color: var(--color-accent);
+				transform: translateY(-1px);
+			}
+			.latest-thumb {
+				flex: 0 0 auto;
+				width: 120px;
+				height: 80px;
+				object-fit: cover;
+				border-radius: 8px;
+			}
+			.latest-body {
+				display: flex;
+				flex-direction: column;
+				gap: 0.3rem;
+				min-width: 0;
+			}
+			.latest-meta {
+				display: flex;
+				gap: 0.6em;
+				align-items: center;
+				font-size: 0.75rem;
+				color: var(--color-text-muted);
+			}
+			.latest-cat {
+				color: var(--color-accent);
+				background: rgba(182, 90, 59, 0.08);
+				padding: 0.05rem 0.5rem;
+				border-radius: 999px;
+				font-weight: 600;
+			}
+			.latest-title {
+				font-family: var(--font-serif);
+				color: var(--color-primary);
+				font-size: 0.98rem;
+				line-height: 1.5;
+				font-weight: 700;
+				display: -webkit-box;
+				-webkit-line-clamp: 3;
+				-webkit-box-orient: vertical;
+				overflow: hidden;
+			}
+			.latest-list a:hover .latest-title {
+				color: var(--color-accent);
+			}
+			/* 見出しの右端の「もっと見る」（区切り線の後ろに置く） */
+			.title-more {
+				order: 2;
+				font-family: var(--font-sans, inherit);
+				font-size: 0.85rem;
+				font-weight: 500;
+				color: var(--color-accent);
+				text-decoration: none;
+				white-space: nowrap;
+			}
+			.title-more:hover {
+				text-decoration: underline;
+			}
+			@media (max-width: 900px) {
+				.top-row {
+					grid-template-columns: 1fr;
+					gap: 1.8rem;
+				}
+			}
+			@media (max-width: 720px) {
+				/* スマホでは、開いた画面にヘリのニュースまで入るように詰める */
+				.top-row {
+					gap: 1.2rem;
+				}
+				.top-row .section-sub {
+					display: none;
+				}
+				.top-row .section-title {
+					margin-bottom: 0.7rem;
+				}
+				.hero-sub2 {
+					display: none;
+				}
+				.latest-thumb {
+					width: 84px;
+					height: 56px;
+				}
+				.latest-title {
+					font-size: 0.9rem;
+					-webkit-line-clamp: 2;
+				}
+				.latest-list a {
+					padding: 0.55rem;
+				}
+				.latest-list {
+					gap: 0.6rem;
+				}
+			}
+
 			/* カテゴリ（件数つき） */
 			.categories {
 				display: flex;
@@ -281,17 +402,19 @@ const tags = Object.entries(tagCounts)
 
 			@media (max-width: 720px) {
 				.hero {
-					padding: 2.2rem 1rem 2.5rem;
+					padding: 1.5rem 1rem 1.7rem;
 				}
 				.hero h1 {
 					font-size: 1.8rem;
+					margin-bottom: 0.25em;
 				}
 				.hero p {
 					font-size: 0.9rem;
 					line-height: 1.7;
+					margin-bottom: 1em;
 				}
 				main {
-					padding: 1.8rem 1rem 1rem;
+					padding: 1.2rem 1rem 1rem;
 				}
 				.block {
 					margin-bottom: 2.5rem;
@@ -310,7 +433,7 @@ const tags = Object.entries(tagCounts)
 		<section class="hero">
 			<div class="hero-inner">
 				<h1><span class="hero-mark">✈</span>ヘリブログ</h1>
-				<p>現役ヘリコプターパイロットが書く航空ブログ。<br />飛行の現場から、機体のこと、事故の教訓、訓練のことまで。</p>
+				<p>現役ヘリコプターパイロットが書く航空ブログ。<span class="hero-sub2"><br />飛行の現場から、機体のこと、事故の教訓、訓練のことまで。</span></p>
 				<div class="hero-actions">
 					<a href="/blog/" class="hero-btn primary">記事を読む</a>
 					<a href="/search/" class="hero-btn ghost">🔍 検索</a>
@@ -318,17 +441,35 @@ const tags = Object.entries(tagCounts)
 			</div>
 		</section>
 		<main>
-			<section class="block">
-				<h2 class="section-title">最新の記事</h2>
-				<p class="section-sub">直近の更新</p>
-				<PostGrid posts={latest} />
-			</section>
-
-			<section class="block">
-				<h2 class="section-title">ヘリのニュース</h2>
-				<p class="section-sub">報道各社の見出しを自動で集めています</p>
-				<HeliNews limit={6} more />
-			</section>
+			<div class="top-row block">
+				<section>
+					<h2 class="section-title">最新の記事<a href="/blog/" class="title-more">もっと見る →</a></h2>
+					<p class="section-sub">直近の更新</p>
+					<ul class="latest-list">
+						{latest.map((post) => (
+							<li>
+								<a href={`/blog/${post.id}/`}>
+									{post.data.heroImage && (
+										<Image src={post.data.heroImage} alt="" width={240} height={160} class="latest-thumb" />
+									)}
+									<span class="latest-body">
+										<span class="latest-meta">
+											<FormattedDate date={post.data.pubDate} />
+											{post.data.category && <span class="latest-cat">{post.data.category}</span>}
+										</span>
+										<span class="latest-title">{post.data.title}</span>
+									</span>
+								</a>
+							</li>
+						))}
+					</ul>
+				</section>
+				<section>
+					<h2 class="section-title">ヘリのニュース</h2>
+					<p class="section-sub">報道各社の見出しを自動で集めています</p>
+					<HeliNews limit={6} more />
+				</section>
+			</div>
 
 			{featured.length > 0 && (
 				<section class="block">
