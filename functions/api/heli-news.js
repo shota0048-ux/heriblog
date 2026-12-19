@@ -1,4 +1,5 @@
-// ヘリ関連ニュースの見出しを Google ニュースの RSS から集めて JSON で返す（Cloudflare Pages Functions）
+// ヘリ関連ニュースの見出しを Google ニュースと Bing ニュースの RSS から集めて JSON で返す（Cloudflare Pages Functions）
+// Google は Cloudflare の一部のサーバーからのアクセスを断ることがあるため、Bing でも集めて合わせる
 // 本文は取得・転載しない。見出し・配信元・日時・リンクのみ。
 
 const QUERIES = ['ヘリコプター', 'ドクターヘリ', '防災ヘリ', '消防ヘリ', 'ヘリ 事故', 'ヘリ 不時着'];
@@ -9,9 +10,9 @@ const STALE_SEC = 7 * 86400; // 取得に失敗したときは最大7日前の�
 const RETRY_SEC = 600; // 失敗したあと、次に取りに行くまでの間隔
 
 // 見出しに「ヘリ」を含むが別の意味の語
-const EXCLUDE = /ヘリウム|ヘリオス|ヘリテージ|ヘリックス|ヘリコバクター|ヘリンボーン|機材一覧|登録日|航空フォト|＜画像|<画像|コード・ブルー|見逃し|ドラマ/;
+const EXCLUDE = /ヘリウム|ヘリオス|ヘリテージ|ヘリックス|ヘリコバクター|ヘリンボーン|機材一覧|登録日|航空フォト|＜画像|<画像|コード・ブルー|見逃し|ドラマ|社ヘリから/;
 // 機械翻訳の海外サイトや動画配信など、ニュースとして読みにくい配信元
-const EXCLUDE_SOURCE = /^(Vietnam\.vn|VOI\.ID|KoSSev|Traders Union|TVer|Motorcycle Sports)$/;
+const EXCLUDE_SOURCE = /^(Vietnam\.vn|VOI\.ID|KoSSev|Traders Union|TVer|Motorcycle Sports|Star News Korea|스타뉴스|TRILL)$/;
 // まとめサイト（同じ記事の元の配信元があればそちらを優先）
 const AGGREGATORS = /Yahoo!ニュース|ライブドアニュース|goo ニュース|gooニュース|dメニューニュース|auone|Infoseek|エキサイトニュース|BIGLOBE|SmartNews|LINE NEWS|ニフティニュース|MSN/;
 
@@ -48,6 +49,30 @@ function parse(xml) {
 	return out;
 }
 
+function parseBing(xml) {
+	const out = [];
+	for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+		const b = m[1];
+		const title = tag(b, 'title').replace(/\s*(\.\.\.|…)$/, '').trim();
+		const source = tag(b, 'News:Source');
+		const time = Date.parse(tag(b, 'pubDate'));
+		let link = tag(b, 'link');
+		try {
+			const real = new URL(link).searchParams.get('url'); // 元記事のURL
+			if (real && /^https?:\/\//.test(real)) link = real;
+		} catch {}
+		if (title && link && !Number.isNaN(time)) out.push({ title, source, link, time });
+	}
+	return out;
+}
+
+async function fetchBing(q) {
+	const url = `https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=rss&setlang=ja&cc=JP&qft=${encodeURIComponent('sortbydate="1"')}`;
+	const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; heriblog/1.0)' } });
+	if (!res.ok) throw new Error(`bing ${res.status}`);
+	return parseBing(await res.text());
+}
+
 // 同じニュースかどうか（見出しの2文字ずつの重なりで判定）
 function norm(t) {
 	return t.replace(/（[^）]*）|\([^)]*\)|【[^】]*】|［[^］]*］/g, '').replace(/[\s　、。・「」『』！？!?,.:：…\-–—|｜]/g, '');
@@ -80,17 +105,22 @@ async function fetchFeed(q) {
 // 1本目：「ヘリコプター」単独（新しい記事が最も多く取れる）。2本目：残りの語をまとめて
 const FEEDS = [QUERIES[0], QUERIES.slice(1).map((q) => q.replace(/\s+/g, '')).join(' OR ')];
 
+const BING_FEEDS = ['ヘリコプター', 'ドクターヘリ OR 防災ヘリ OR 消防ヘリ'];
+const WEEK_MS = 7 * 86400 * 1000;
+
 async function collect() {
 	const results = [];
-	for (const q of FEEDS) {
+	const jobs = [...FEEDS.map((q) => () => fetchFeed(q)), ...BING_FEEDS.map((q) => () => fetchBing(q))];
+	for (const job of jobs) {
 		try {
-			results.push(await fetchFeed(q));
+			results.push(await job());
 		} catch {
 			// 取れた分だけ使う
 		}
 	}
-	if (!results.flat().length) throw new Error('google news unavailable');
-	const all = results.flat().filter((it) => it.title.includes('ヘリ') && !EXCLUDE.test(it.title) && !EXCLUDE_SOURCE.test(it.source));
+	if (!results.flat().length) throw new Error('news unavailable');
+	const since = Date.now() - WEEK_MS;
+	const all = results.flat().filter((it) => it.time >= since && it.title.includes('ヘリ') && !EXCLUDE.test(it.title) && !EXCLUDE_SOURCE.test(it.source));
 	all.sort((a, b) => a.time - b.time); // 古い順に見て、最初に出た配信元を基本にする
 
 	const kept = [];
@@ -130,8 +160,8 @@ function json(body, maxAge) {
 export async function onRequestGet(context) {
 	const cache = typeof caches !== 'undefined' ? caches.default : null;
 	const origin = new URL(context.request.url).origin;
-	const freshKey = new Request(`${origin}/api/heli-news?v=fresh4`);
-	const staleKey = new Request(`${origin}/api/heli-news?v=stale4`);
+	const freshKey = new Request(`${origin}/api/heli-news?v=fresh5`);
+	const staleKey = new Request(`${origin}/api/heli-news?v=stale5`);
 
 	if (cache) {
 		const hit = await cache.match(freshKey);
