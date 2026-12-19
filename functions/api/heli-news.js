@@ -6,6 +6,7 @@ const WINDOW = '7d';
 const MAX_ITEMS = 60;
 const FRESH_SEC = 3600; // 1時間ごとに取り直す
 const STALE_SEC = 7 * 86400; // 取得に失敗したときは最大7日前の結果を出す
+const RETRY_SEC = 600; // 失敗したあと、次に取りに行くまでの間隔
 
 // 見出しに「ヘリ」を含むが別の意味の語
 const EXCLUDE = /ヘリウム|ヘリオス|ヘリテージ|ヘリックス|ヘリコバクター|ヘリンボーン|機材一覧|登録日|航空フォト|＜画像|<画像|コード・ブルー|見逃し|ドラマ/;
@@ -63,15 +64,32 @@ function similar(a, b) {
 	return inter / small >= 0.6;
 }
 
+// 1回の検索にまとめる（アクセス回数を減らす）。失敗したら語ごとの検索も試し、取れた分を使う
+// 括弧でくくると Google ニュースはほとんど返さないので、語の間の空白を詰めて OR でつなぐ（FEEDS 参照）
+
+async function fetchFeed(q) {
+	const url = `https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:${WINDOW}`)}&hl=ja&gl=JP&ceid=JP:ja`;
+	const res = await fetch(url, {
+		headers: { 'User-Agent': 'Mozilla/5.0 (compatible; heriblog/1.0)', Accept: 'application/rss+xml, application/xml' },
+	});
+	if (!res.ok) throw new Error(`google news ${res.status}`);
+	return parse(await res.text());
+}
+
+// 一度にたくさん問い合わせると Google に一時的に断られるので、2本だけを順番に取る
+// 1本目：「ヘリコプター」単独（新しい記事が最も多く取れる）。2本目：残りの語をまとめて
+const FEEDS = [QUERIES[0], QUERIES.slice(1).map((q) => q.replace(/\s+/g, '')).join(' OR ')];
+
 async function collect() {
-	const results = await Promise.all(
-		QUERIES.map(async (q) => {
-			const url = `https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:${WINDOW}`)}&hl=ja&gl=JP&ceid=JP:ja`;
-			const res = await fetch(url, { headers: { 'User-Agent': 'heriblog/1.0' } });
-			if (!res.ok) throw new Error(`google news ${res.status}`);
-			return parse(await res.text());
-		}),
-	);
+	const results = [];
+	for (const q of FEEDS) {
+		try {
+			results.push(await fetchFeed(q));
+		} catch {
+			// 取れた分だけ使う
+		}
+	}
+	if (!results.flat().length) throw new Error('google news unavailable');
 	const all = results.flat().filter((it) => it.title.includes('ヘリ') && !EXCLUDE.test(it.title) && !EXCLUDE_SOURCE.test(it.source));
 	all.sort((a, b) => a.time - b.time); // 古い順に見て、最初に出た配信元を基本にする
 
@@ -92,6 +110,7 @@ async function collect() {
 			dup.others.push(it.source);
 		}
 	}
+	if (!kept.length) throw new Error('no items');
 	const items = kept
 		.sort((a, b) => b.time - a.time)
 		.slice(0, MAX_ITEMS)
@@ -111,8 +130,8 @@ function json(body, maxAge) {
 export async function onRequestGet(context) {
 	const cache = typeof caches !== 'undefined' ? caches.default : null;
 	const origin = new URL(context.request.url).origin;
-	const freshKey = new Request(`${origin}/api/heli-news?v=fresh`);
-	const staleKey = new Request(`${origin}/api/heli-news?v=stale`);
+	const freshKey = new Request(`${origin}/api/heli-news?v=fresh4`);
+	const staleKey = new Request(`${origin}/api/heli-news?v=stale4`);
 
 	if (cache) {
 		const hit = await cache.match(freshKey);
@@ -120,18 +139,17 @@ export async function onRequestGet(context) {
 	}
 	try {
 		const data = await collect();
-		const res = json(data, 600);
 		if (cache) {
-			const fresh = json(data, FRESH_SEC);
-			const stale = json(data, STALE_SEC);
-			context.waitUntil(Promise.all([cache.put(freshKey, fresh), cache.put(staleKey, stale)]));
+			context.waitUntil(
+				Promise.all([cache.put(freshKey, json(data, FRESH_SEC)), cache.put(staleKey, json(data, STALE_SEC))]),
+			);
 		}
-		return res;
-	} catch (e) {
-		if (cache) {
-			const old = await cache.match(staleKey);
-			if (old) return old;
-		}
-		return json({ updated: null, items: [], error: 'unavailable' }, 60);
+		return json(data, 600);
+	} catch {
+		// 取れなかったときは前回の結果を出し、10分間は取りに行かない
+		const old = cache ? await cache.match(staleKey) : null;
+		const data = old ? await old.json() : { updated: null, items: [], error: 'unavailable' };
+		if (cache) context.waitUntil(cache.put(freshKey, json(data, RETRY_SEC)));
+		return json(data, 300);
 	}
 }
