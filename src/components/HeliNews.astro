@@ -12,7 +12,7 @@ const { limit = 60, more = false } = Astro.props;
 		<li class="hn-status">ニュースを読み込み中…</li>
 	</ul>
 	<p class="hn-note">
-		Googleニュースから、見出しに「ヘリ」を含む記事を自動で集めています（毎日、朝7時と夕方5時に更新）。リンク先は各報道機関のサイトです。ヘリと関係の薄い記事が混ざることがあります。<span class="hn-updated"></span>
+		Googleニュースから、見出しに「ヘリ」を含む記事を自動で集めています（毎日、朝7時と夕方5時に更新）。リンク先は各報道機関のサイトです。ヘリと関係の薄い記事が混ざることがあります。NEWは、前回の更新より後に出た記事です。<span class="hn-updated"></span>
 	</p>
 	{more && <p class="hn-more"><a href="/news/">ヘリのニュースをもっと見る →</a></p>}
 </div>
@@ -46,6 +46,19 @@ const { limit = 60, more = false } = Astro.props;
 	.hn-list :global(a:hover) {
 		color: var(--color-accent);
 		text-decoration: underline;
+	}
+	.hn-list :global(.hn-new) {
+		display: inline-block;
+		margin-right: 0.5em;
+		padding: 0.1em 0.5em;
+		border-radius: 4px;
+		background: var(--color-accent);
+		color: #fff;
+		font-size: 0.68rem;
+		font-weight: 700;
+		line-height: 1.4;
+		letter-spacing: 0.04em;
+		vertical-align: 0.1em;
 	}
 	.hn-list :global(.hn-meta) {
 		display: block;
@@ -125,6 +138,7 @@ const { limit = 60, more = false } = Astro.props;
 				a.rel = 'noopener nofollow';
 				const meta = el('span', 'hn-meta');
 				meta.append(el('span', 'hn-date', fmt.format(it.time)), document.createTextNode(it.source + (it.others ? `（ほか${it.others}件）` : '')));
+				if (it.isNew) li.append(el('span', 'hn-new', 'NEW'));
 				li.append(a, meta);
 				list.append(li);
 			}

@@ -115,6 +115,14 @@ function secondsToNextUpdate(now = Date.now()) {
 	return Math.max(60, Math.ceil((next - now) / 1000));
 }
 
+// NEW を付ける境目：1つ前の更新時刻（これより後に出た記事が「前回の更新以降の新しい記事」）
+function previousUpdate(now = Date.now()) {
+	const JST = 9 * 3600 * 1000;
+	const day = Math.floor((now + JST) / 86400000) * 86400000 - JST; // 日本時間の0時
+	const past = [-1, 0].flatMap((d) => UPDATE_HOURS_JST.map((h) => day + d * 86400000 + h * 3600000)).filter((t) => t <= now);
+	return past[past.length - 2];
+}
+
 // 新しく取れた見出しを集める。google: Google から1本でも取れたか
 async function fetchAll() {
 	const raw = [];
@@ -179,13 +187,17 @@ function json(body, maxAge) {
 
 // 画面に渡す形（others は件数にする）
 function view(data) {
-	return { updated: data.updated, items: data.items.map((it) => ({ ...it, others: it.others.length })) };
+	const since = previousUpdate();
+	return {
+		updated: data.updated,
+		items: data.items.map((it) => ({ ...it, others: it.others.length, isNew: it.time > since })),
+	};
 }
 
 export async function onRequestGet(context) {
 	const cache = typeof caches !== 'undefined' ? caches.default : null;
 	const origin = new URL(context.request.url).origin;
-	const freshKey = new Request(`${origin}/api/heli-news?v=fresh7`);
+	const freshKey = new Request(`${origin}/api/heli-news?v=fresh8`);
 	const storeKey = new Request(`${origin}/api/heli-news?v=store6`); // これまでに集めた一覧（7日分）
 
 	if (cache) {
