@@ -9,6 +9,7 @@ const MAX_ITEMS = 60;
 const UPDATE_HOURS_JST = [7, 17];
 const STALE_SEC = 7 * 86400; // これまでに集めた一覧を保存しておく期間
 const RETRY_SEC = 600; // Google が取れなかったとき、次に取りに行くまでの間隔
+const SHARE_SEC = 120; // Google が取れていない間、共有の一覧を見直す間隔
 
 // 見出しに「ヘリ」を含むが別の意味の語
 const EXCLUDE = /ヘリウム|ヘリオス|ヘリテージ|ヘリックス|ヘリコバクター|ヘリンボーン|機材一覧|登録日|航空フォト|＜画像|<画像|コード・ブルー|見逃し|ドラマ|社ヘリから/;
@@ -115,6 +116,20 @@ function secondsToNextUpdate(now = Date.now()) {
 	return Math.max(60, Math.ceil((next - now) / 1000));
 }
 
+// いまの一覧の更新時刻（直前の朝7時か夕方5時）と、その1つ前
+function pastUpdates(now) {
+	const JST = 9 * 3600 * 1000;
+	const day = Math.floor((now + JST) / 86400000) * 86400000 - JST; // 日本時間の0時
+	return [-1, 0].flatMap((d) => UPDATE_HOURS_JST.map((h) => day + d * 86400000 + h * 3600000)).filter((t) => t <= now);
+}
+function currentUpdate(now = Date.now()) {
+	return pastUpdates(now).at(-1);
+}
+// NEW を付ける境目：1つ前の更新時刻（これより後に出た記事が「前回の更新以降の新しい記事」）
+function previousUpdate(now = Date.now()) {
+	return pastUpdates(now).at(-2);
+}
+
 // 新しく取れた見出しを集める。google: Google から1本でも取れたか
 async function fetchAll() {
 	const raw = [];
@@ -179,39 +194,58 @@ function json(body, maxAge) {
 
 // 画面に渡す形（others は件数にする）
 function view(data) {
-	return { updated: data.updated, items: data.items.map((it) => ({ ...it, others: it.others.length })) };
+	const since = previousUpdate();
+	return {
+		updated: data.updated,
+		items: data.items.map((it) => ({ ...it, others: it.others.length, isNew: it.time > since })),
+	};
 }
 
+// 画面用の応答。ブラウザに長く残らないよう、保存は長くても10分にする
+function reply(body) {
+	return json(body, Math.min(RETRY_SEC, secondsToNextUpdate()));
+}
+
+// 集めた一覧（7日分）は KV に置いて全拠点で共有する。Cache API は拠点ごとの一時的な控え
 export async function onRequestGet(context) {
 	const cache = typeof caches !== 'undefined' ? caches.default : null;
-	const origin = new URL(context.request.url).origin;
-	const freshKey = new Request(`${origin}/api/heli-news?v=fresh7`);
-	const storeKey = new Request(`${origin}/api/heli-news?v=store6`); // これまでに集めた一覧（7日分）
+	const kv = context.env?.HELI_NEWS;
+	const { origin, hostname } = new URL(context.request.url);
+	const freshKey = new Request(`${origin}/api/heli-news?v=fresh9`);
+	const listKey = hostname === 'heli-coblog.com' ? 'list:production' : 'list:preview'; // 試作と本番を混ぜない
 
-	if (cache) {
-		const hit = await cache.match(freshKey);
-		if (hit) return hit;
+	const hit = cache ? await cache.match(freshKey) : null;
+	if (hit) return reply(await hit.json());
+
+	let saved = null;
+	let readable = Boolean(kv);
+	try {
+		saved = kv ? await kv.get(listKey, 'json') : null;
+	} catch {
+		readable = false; // 読めなかったときは、少ない一覧で上書きしないよう書き込みもしない
 	}
 
-	const prevRes = cache ? await cache.match(storeKey) : null;
-	const prev = prevRes ? await prevRes.json() : null;
-	const { raw, google } = await fetchAll();
-	const items = build([...(prev?.items || []), ...raw]);
-
-	if (!items.length) {
-		const empty = { updated: null, items: [], error: 'unavailable' };
-		if (cache) context.waitUntil(cache.put(freshKey, json(empty, RETRY_SEC)));
-		return json(empty, 60);
+	const now = Date.now();
+	const slotStart = currentUpdate(now);
+	// Google から取れるまでは10分おきに取り直す。取れたら次の更新時刻まで取りに行かない
+	const done = (d) => d?.googleAt >= slotStart;
+	let data = saved;
+	if (!done(saved) && !(saved?.triedAt > now - RETRY_SEC * 1000)) {
+		const { raw, google } = await fetchAll();
+		data = {
+			updated: raw.length ? now : (saved?.updated ?? null),
+			triedAt: now,
+			googleAt: google ? now : (saved?.googleAt ?? 0),
+			items: build([...(saved?.items || []), ...raw]),
+		};
+		if (readable) {
+			context.waitUntil(kv.put(listKey, JSON.stringify(data), { expirationTtl: STALE_SEC }).catch(() => {}));
+		}
 	}
 
-	const data = { updated: raw.length ? Date.now() : prev?.updated ?? null, items };
-	// 次の更新時刻まで同じ一覧を出す。Google が取れなかったときは、10分後にまた取りに行く
-	const untilNext = secondsToNextUpdate();
-	const ttl = google ? untilNext : Math.min(RETRY_SEC, untilNext);
-	if (cache) {
-		context.waitUntil(
-			Promise.all([cache.put(freshKey, json(view(data), ttl)), cache.put(storeKey, json(data, STALE_SEC))]),
-		);
-	}
-	return json(view(data), Math.min(ttl, 600));
+	const body = data.items.length ? view(data) : { updated: null, items: [], error: 'unavailable' };
+	// まだ Google から取れていない間は、ほかの拠点で取れた分を早めに拾う
+	const ttl = done(data) ? secondsToNextUpdate() : Math.min(SHARE_SEC, secondsToNextUpdate());
+	if (cache) context.waitUntil(cache.put(freshKey, json(body, ttl)));
+	return reply(body);
 }
