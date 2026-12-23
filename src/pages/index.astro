@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import FormattedDate from '../components/FormattedDate.astro';
+import HeliIcon from '../components/HeliIcon.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import HeliNews from '../components/HeliNews.astro';
@@ -87,8 +88,8 @@ const tags = Object.entries(tagCounts)
 			.hero-mark {
 				color: var(--color-accent-soft);
 				display: inline-block;
-				transform: rotate(-15deg);
-				margin-right: 0.2em;
+				margin-right: 0.3em;
+				vertical-align: -0.1em;
 			}
 			.hero p {
 				color: rgba(255, 255, 255, 0.85);
@@ -432,7 +433,7 @@ const tags = Object.entries(tagCounts)
 		<Header />
 		<section class="hero">
 			<div class="hero-inner">
-				<h1><span class="hero-mark">✈</span>ヘリブログ</h1>
+				<h1><span class="hero-mark"><HeliIcon /></span>ヘリブログ</h1>
 				<p>現役ヘリコプターパイロットが書く航空ブログ。<span class="hero-sub2"><br />飛行の現場から、機体のこと、事故の教訓、訓練のことまで。</span></p>
 				<div class="hero-actions">
 					<a href="/blog/" class="hero-btn primary">記事を読む</a>

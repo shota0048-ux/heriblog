@@ -1,12 +1,13 @@
 ---
 import { SITE_TITLE } from '../consts';
 import HeaderLink from './HeaderLink.astro';
+import HeliIcon from './HeliIcon.astro';
 ---
 
 <header>
 	<nav>
 		<a href="/" class="brand">
-			<span class="brand-mark">✈</span>
+			<span class="brand-mark"><HeliIcon /></span>
 			<span class="brand-name">{SITE_TITLE}</span>
 		</a>
 		<div class="internal-links">
@@ -55,7 +56,6 @@ import HeaderLink from './HeaderLink.astro';
 	.brand-mark {
 		color: var(--color-accent);
 		font-size: 1.1em;
-		transform: rotate(-15deg);
 		display: inline-block;
 	}
 	.brand:hover {
