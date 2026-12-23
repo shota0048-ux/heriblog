@@ -1,5 +1,6 @@
 ---
 // Cusdis コメント欄（ログイン不要・FC2ブログ風）
+const { title } = Astro.props;
 const pageId = Astro.url.pathname;
 const pageUrl = Astro.url.href;
 ---
@@ -16,9 +17,32 @@ const pageUrl = Astro.url.href;
 		data-app-id="7af579de-c687-45e2-9a49-6b727fa29064"
 		data-page-id={pageId}
 		data-page-url={pageUrl}
-		data-page-title={Astro.props.title || ''}
+		data-page-title={title}
 	>
 	</div>
+	<p id="comments-down" class="comments-down" hidden>
+		コメント欄を表示できませんでした。コメントサービス（外部）の障害か、通信の状態が原因と思われます。
+		時間をおいて開き直すか、<a href="https://x.com/CoblogHeli87820" target="_blank" rel="noopener noreferrer">X</a> からお知らせください。
+	</p>
+	<script is:inline>
+		// コメント欄は、読み込めると { from: 'cusdis' } のメッセージを送ってくる。
+		// ページを開いて10秒たっても来なければ、空白のままにせず案内を出す。
+		(function () {
+			var alive = false;
+			function show(down) {
+				document.getElementById('comments-down').hidden = !down;
+				document.getElementById('cusdis_thread').hidden = down;
+			}
+			window.addEventListener('message', function (e) {
+				try {
+					if (JSON.parse(e.data).from === 'cusdis') { alive = true; show(false); }
+				} catch (_) {}
+			});
+			window.addEventListener('load', function () {
+				setTimeout(function () { if (!alive) show(true); }, 10000);
+			});
+		})();
+	</script>
 	<script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
 </div>
 
@@ -32,6 +56,12 @@ const pageUrl = Astro.url.href;
 		font-size: 1.1rem;
 		margin-bottom: 0.6rem;
 		color: #333;
+	}
+	.comments-down {
+		font-size: 0.9em;
+		padding: 1em 1.2em;
+		background: var(--color-bg-soft);
+		border-radius: 8px;
 	}
 	.comments-note {
 		font-size: 0.85em;
