@@ -99,7 +99,7 @@ heroImage: '../../assets/posts/heli-parts-fall-news-hero.jpg'
 
 ### 参考・出典
 
-- STVニュース北海道（Yahoo!ニュース）「訓練中のヘリコプターから金属片落下か… 飛行後の点検で発覚 北海道函館市」（2026年7月11日） [https://news.yahoo.co.jp/articles/d77345aa4e06f423c8ee3c650a26ab11b9ed7ca3](https://news.yahoo.co.jp/articles/d77345aa4e06f423c8ee3c650a26ab11b9ed7ca3)
+- STVニュース北海道（Yahoo!ニュース）「訓練中のヘリコプターから金属片落下か… 飛行後の点検で発覚 北海道函館市」（2026年7月11日）（リンク切れ）
 - 国土交通省「航空機からの落下物対策について新たな対策を講じます」（部品欠落報告制度の拡充・7空港・2017年11月9日開始） [https://www.mlit.go.jp/report/press/kouku07_hh_000106.html](https://www.mlit.go.jp/report/press/kouku07_hh_000106.html)
 - 国土交通省「部品欠落報告について」（部品欠落の定義、留め具の割合、ランプインスペクション） [https://www.mlit.go.jp/koku/haneda/assets/pdf/20220729_2_4.pdf](https://www.mlit.go.jp/koku/haneda/assets/pdf/20220729_2_4.pdf)
 - しんぶん赤旗「航空機 部品欠落1180個／直近2年間」（報告件数・欠落個数） [https://www.jcp.or.jp/akahata/aik19/2019-12-20/2019122004_02_1.html](https://www.jcp.or.jp/akahata/aik19/2019-12-20/2019122004_02_1.html)

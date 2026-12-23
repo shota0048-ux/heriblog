@@ -237,7 +237,7 @@ heroImage: '../../assets/posts/hangar-rotor-strike-hero.jpg'
 
 <strong>出典</strong>
 
-- 北陸放送「兵庫県警ヘリの回転翼が石川県警のヘリポート格納庫に接触 けが人なし 警察庁長官ら搭乗予定で来県」（2026年11月17日配信、Yahoo!ニュース） [https://news.yahoo.co.jp/articles/b427678a4a49712a059d39e6d4c446bd40d7f0aa](https://news.yahoo.co.jp/articles/b427678a4a49712a059d39e6d4c446bd40d7f0aa)／写真 [https://newsdig.tbs.co.jp/articles/gallery/3091311](https://newsdig.tbs.co.jp/articles/gallery/3091311)
+- 北陸放送「兵庫県警ヘリの回転翼が石川県警のヘリポート格納庫に接触 けが人なし 警察庁長官ら搭乗予定で来県」（2026年11月17日配信、Yahoo!ニュース）（リンク切れ）／写真 [https://newsdig.tbs.co.jp/articles/gallery/3091311](https://newsdig.tbs.co.jp/articles/gallery/3091311)
 - 国土地理院 地理院タイル（シームレス空中写真）
 - 航空事故調査委員会「東邦航空株式会社所属シュド式SE3130アルウェットII型JA9002に関する航空事故報告書」（昭和52年3月1日議決） [https://jtsb.mlit.go.jp/aircraft/rep-acci/52-2-JA9002.pdf](https://jtsb.mlit.go.jp/aircraft/rep-acci/52-2-JA9002.pdf)
 - 航空事故調査委員会「朝日ヘリコプター株式会社所属富士ベル式204-B型JA9021に関する航空事故報告書」（昭和53年2月23日議決） [https://jtsb.mlit.go.jp/aircraft/rep-acci/53-3-JA9021.pdf](https://jtsb.mlit.go.jp/aircraft/rep-acci/53-3-JA9021.pdf)

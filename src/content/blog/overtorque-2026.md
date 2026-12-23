@@ -74,7 +74,7 @@ heroImage: '../../assets/posts/overtorque-hero.jpg'
 
 ここまでの内容を1枚の図にまとめると、以下のようになります。
 
-<div class="overtorque-flow">
+<div class="overtorque-flow figure-scroll">
 <svg viewBox="0 0 760 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="オーバートルク発生メカニズムのフロー図">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">

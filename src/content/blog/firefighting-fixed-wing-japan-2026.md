@@ -93,7 +93,7 @@ heroImage: '../../assets/posts/firefighting-fixed-wing-japan-hero.jpg'
 
 ---
 
-*本記事の事実関係は、乗りものニュース「なぜ日本に『消防飛行機』はないのか？」（2026年6月6日配信、[Yahoo!ニュース](https://news.yahoo.co.jp/articles/bc0216c1e62af9847a48b3ddea3ab5c28abe1daf)）に基づきます。後半の主張は筆者（現役ヘリコプターパイロット）個人の見解です。*
+*本記事の事実関係は、乗りものニュース「なぜ日本に『消防飛行機』はないのか？」（2026年6月6日配信、Yahoo!ニュース（リンク切れ））に基づきます。後半の主張は筆者（現役ヘリコプターパイロット）個人の見解です。*
 
 *ヒーロー画像：「Canadair CL-415 water bomber fighting a fire at Boise」 by Forest Service, USDA / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Canadair_CL-415_water_bomber_fighting_a_fire_at_Boise,_on_2016-07-26_(42583503324).jpg) / Public Domain*
 

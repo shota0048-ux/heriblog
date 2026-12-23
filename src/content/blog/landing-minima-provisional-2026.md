@@ -132,6 +132,6 @@ ICAOの方式設定基準に準拠し、**障害物を実測してOCA/OCHを算�
 
 - 「着陸の最低気象条件（Landing minima）徹底解説」パイロットガイド [https://pilot-guide-jp.com/%E7%9D%80%E9%99%B8%E3%81%AE%E6%9C%80%E4%BD%8E%E6%B0%97%E8%B1%A1%E6%9D%A1%E4%BB%B6%EF%BC%88landing-minima%EF%BC%89%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC/](https://pilot-guide-jp.com/%E7%9D%80%E9%99%B8%E3%81%AE%E6%9C%80%E4%BD%8E%E6%B0%97%E8%B1%A1%E6%9D%A1%E4%BB%B6%EF%BC%88landing-minima%EF%BC%89%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC/)
 - 神戸空港「サークリングアプローチとビジュアルアプローチの違いは？」 [https://www.kobeairport.jp/pilot/4782/](https://www.kobeairport.jp/pilot/4782/)
-- AIM-J（NPO法人AIM-J編纂協会）管制方式基準改正の要点と解説 [http://www.japa-shibu.jp/japa/topics/2008/0722aimj_rinji.pdf](http://www.japa-shibu.jp/japa/topics/2008/0722aimj_rinji.pdf)
+- AIM-J（NPO法人AIM-J編纂協会）管制方式基準改正の要点と解説（リンク切れ）
 
 **画像出典**：Wikimedia Commons "Approach lighting system Cologne Bonn Airport" by Raimond Spekking（CC BY-SA 4.0）

@@ -89,7 +89,7 @@ TBS NEWS DIG（2026年6月19日配信）が、考えさせられる救助事案�
 
 ---
 
-*本記事の事実関係は、TBS NEWS DIG（JNN、2026年6月19日配信）の報道に基づきます（[Yahoo!ニュース](https://news.yahoo.co.jp/articles/f2117d0044a220a751e99e442daee8ed4b7a1d10)）。有料化に関する記述は一般的な状況の整理および筆者（現役ヘリコプターパイロット）個人の見解で、各自治体の制度の詳細は公式情報をご確認ください。*
+*本記事の事実関係は、TBS NEWS DIG（JNN、2026年6月19日配信）の報道に基づきます（Yahoo!ニュース（リンク切れ））。有料化に関する記述は一般的な状況の整理および筆者（現役ヘリコプターパイロット）個人の見解で、各自治体の制度の詳細は公式情報をご確認ください。*
 
 *ヒーロー画像：「Rescue Helicopter REGA, Fronalpstock」（山岳救助ヘリの例） by Roy Egloff / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CH.SZ.Stoos_Fronalpstock_Sequence_Rescue-Helicopter_REGA_16K_16x9-R.jpg) / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)（本記事への掲載にあたりリサイズを行いました。写真はイメージで、本文の事案とは無関係です）*
 

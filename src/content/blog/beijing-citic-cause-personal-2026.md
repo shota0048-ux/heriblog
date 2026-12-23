@@ -77,8 +77,8 @@ heroImage: '../../assets/posts/beijing-citic-cause-hero.jpg'
 
 **出典**
 
-- BBC News（Yahoo!ニュース）「北京・最高層ビルの小型機衝突、操縦者の『個人的理由』が原因と 中国当局が発表」（2026年7月2日） [https://news.yahoo.co.jp/articles/33d235f2ff900f6ebeb1f19d26f9d3a083d0d738](https://news.yahoo.co.jp/articles/33d235f2ff900f6ebeb1f19d26f9d3a083d0d738)
-- CNN.co.jp（Yahoo!ニュース）「北京最高層ビルに突入の小型機、パイロットは66歳男性　当局は『自殺願望』あったと発表」 [https://news.yahoo.co.jp/articles/b6cf06b476d1f9fc0e72c25cdc9defdebfac66da](https://news.yahoo.co.jp/articles/b6cf06b476d1f9fc0e72c25cdc9defdebfac66da)
+- BBC News（Yahoo!ニュース）「北京・最高層ビルの小型機衝突、操縦者の『個人的理由』が原因と 中国当局が発表」（2026年7月2日）（リンク切れ）
+- CNN.co.jp（Yahoo!ニュース）「北京最高層ビルに突入の小型機、パイロットは66歳男性　当局は『自殺願望』あったと発表」（リンク切れ）
 - 中央日報日本語版（Yahoo!ニュース）「北京ビル衝突の操縦士は66歳の離婚男性…日記には『自殺』ほのめかす記述」 [https://news.yahoo.co.jp/articles/880f921eb3fd341e9dcbbc2ba4dbe80d3c2b65c7](https://news.yahoo.co.jp/articles/880f921eb3fd341e9dcbbc2ba4dbe80d3c2b65c7)
 
 **画像出典**：Wikimedia Commons "CITIC Tower 2021" by N509FZ（CC BY-SA 4.0）。北京・CITICタワー（中国尊）。

@@ -28,7 +28,7 @@ const jsonLd = {
 		'@type': 'Person',
 		name: 'ヘリブログ管理人',
 		description: '現役ヘリコプターパイロット',
-		url: new URL('/about', Astro.site).href,
+		url: new URL('/about/', Astro.site).href,
 	},
 	publisher: {
 		'@type': 'Organization',
@@ -40,7 +40,7 @@ const jsonLd = {
 
 <html lang="ja">
 	<head>
-		<BaseHead title={title} description={description} image={heroImage} />
+		<BaseHead title={title} description={description} image={heroImage} type="article" />
 		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 		<style>
 			.hero-banner {
@@ -129,7 +129,6 @@ const jsonLd = {
 			.last-updated-on {
 				font-size: 0.85rem;
 				color: var(--color-text-muted);
-				font-style: italic;
 				margin-top: 0.5em;
 			}
 
@@ -176,7 +175,7 @@ const jsonLd = {
 			<article data-pagefind-body>
 				{heroImage && (
 					<div class="hero-banner">
-						<Image width={1280} height={640} src={heroImage} alt={title} data-pagefind-meta="image[src]" />
+						<Image width={1280} height={640} src={heroImage} alt={title} loading="eager" fetchpriority="high" data-pagefind-meta="image[src]" />
 					</div>
 				)}
 				<div class="article-wrap">
@@ -190,7 +189,7 @@ const jsonLd = {
 						<h1 class="article-title" data-pagefind-meta="title">{title}</h1>
 						{updatedDate && (
 							<div class="last-updated-on">
-								Last updated on <FormattedDate date={updatedDate} />
+								最終更新：<FormattedDate date={updatedDate} />
 							</div>
 						)}
 					</header>

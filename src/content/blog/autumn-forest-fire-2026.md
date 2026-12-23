@@ -84,7 +84,7 @@ heroImage: '../../assets/posts/autumn-forest-fire-hero.jpg'
 
 ### 出典
 
-- HTB「[【網走・山林火災】自衛隊ヘリが消火開始 75ヘクタール焼失もけが人なし](https://www.htb.co.jp/news/archives_40002.html)」
+- HTB「【網走・山林火災】自衛隊ヘリが消火開始 75ヘクタール焼失もけが人なし（リンク切れ）」
 - 北海道ニュースUHB／Yahoo!ニュース「[国有林で山林火災が発生 1日経っても鎮火せず 道が自衛隊に災害派遣を要請](https://news.yahoo.co.jp/articles/1de54aa9661f97f3b1c7a3136f8e1d3c5cb00af0)」
 - 北海道新聞「[網走の山林火災 75ヘクタール焼失 消火活動続く](https://www.hokkaido-np.co.jp/article/1391149/)」
 - 消防庁・林野庁「[林野火災の現状と予防に係る取組状況](https://www.fdma.go.jp/singi_kento/kento/items/post-167/01/shiryou5-1.pdf)」（大船渡市林野火災を踏まえた消防防災対策のあり方に関する検討会 資料5-1）

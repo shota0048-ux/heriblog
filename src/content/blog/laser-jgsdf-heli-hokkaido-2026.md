@@ -107,7 +107,7 @@ heroImage: '../../assets/posts/laser-jgsdf-heli-hero.jpg'
 
 **出典**
 
-- Yahoo!ニュース（配信元報道）「陸自ヘリにレーザー照射　北海道剣淵町上空」（2026年7月） [https://news.yahoo.co.jp/articles/943993434bcb033256071c36b648ae2c9af58ccd](https://news.yahoo.co.jp/articles/943993434bcb033256071c36b648ae2c9af58ccd)
+- Yahoo!ニュース（配信元報道）「陸自ヘリにレーザー照射　北海道剣淵町上空」（2026年7月）（リンク切れ）
 - J-Defense《ニュース解説》「航空機へのレーザー照射──陸自ヘリ事案から考える実態と対策」 [https://j-defense.ikaros.jp/docs/commentary/003294.html](https://j-defense.ikaros.jp/docs/commentary/003294.html)
 - 国土交通省「レーザー照射や凧揚げの規制について」 [https://www.mlit.go.jp/koku/koku_tk1_000048.html](https://www.mlit.go.jp/koku/koku_tk1_000048.html)
 - 航空法 第134条の3（飛行に影響を及ぼすおそれのある行為） [https://lawzilla.jp/law/327AC0000000231?n=ln134_3&mode=only](https://lawzilla.jp/law/327AC0000000231?n=ln134_3&mode=only)

@@ -90,8 +90,8 @@ heroImage: '../../assets/posts/doctor-heli-two-pilot-hero.jpg'
 
 **出典**
 
-- 読売新聞オンライン（Yahoo!ニュース）「【ドクターヘリ整備士不足・運航停止問題】病院側は『2パイロット制』を要望…斎藤知事『しっかりスクラムを組んでいく』」 [https://news.yahoo.co.jp/articles/408b934745d5f26f6de15c407dc2961486850a80](https://news.yahoo.co.jp/articles/408b934745d5f26f6de15c407dc2961486850a80)
+- 読売新聞オンライン（Yahoo!ニュース）「【ドクターヘリ整備士不足・運航停止問題】病院側は『2パイロット制』を要望…斎藤知事『しっかりスクラムを組んでいく』」（リンク切れ）
 - サンテレビニュース「兵庫のドクターヘリ『2パイロット制』導入へ　整備士不足で運休常態化」（2026年7月9日） [https://www.sun-tv.co.jp/suntvnews/news/2026/07/09/95540/](https://www.sun-tv.co.jp/suntvnews/news/2026/07/09/95540/)
-- 関西テレビ（Yahoo!ニュース）「兵庫県 ドクターヘリ『2パイロット制』導入へ　県北部のヘリは全国一の稼働率」 [https://news.yahoo.co.jp/articles/8da355442100296361c0eb5a075124c158431cb7](https://news.yahoo.co.jp/articles/8da355442100296361c0eb5a075124c158431cb7)
+- 関西テレビ（Yahoo!ニュース）「兵庫県 ドクターヘリ『2パイロット制』導入へ　県北部のヘリは全国一の稼働率」（リンク切れ）
 
 **画像出典**：Wikimedia Commons "Nakanihon Air Service JA81TT Eurocopter EC135P1 DoctorHeli" by Chatama（CC0）。記事内容と直接の関係はないイメージ画像（ドクターヘリの一例）。

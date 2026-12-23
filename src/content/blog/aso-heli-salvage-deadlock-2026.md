@@ -90,7 +90,7 @@ KKT熊本県民テレビの報道（2026年6月5日配信）によれば、阿�
 
 ---
 
-*本記事の事実関係は、KKT熊本県民テレビ「『金銭的に…』阿蘇火口に墜落の遊覧ヘリ 引き上げできない事情」（2026年6月5日配信、[Yahoo!ニュース](https://news.yahoo.co.jp/articles/e72f07504a7d54de2bc85e5aeafb785837c47ecc)）に基づきます。後半の主張は筆者（現役ヘリコプターパイロット）個人の見解です。*
+*本記事の事実関係は、KKT熊本県民テレビ「『金銭的に…』阿蘇火口に墜落の遊覧ヘリ 引き上げできない事情」（2026年6月5日配信、Yahoo!ニュース（リンク切れ））に基づきます。後半の主張は筆者（現役ヘリコプターパイロット）個人の見解です。*
 
 *ヒーロー画像：「Mount Aso acid lake seen from helicopter by ET」 by Wikiwanito / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mount_Aso_acid_lake_seen_from_helicopter_by_ET.jpg) / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)（本記事への掲載にあたりリサイズを行いました）*
 

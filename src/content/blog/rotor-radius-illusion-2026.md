@@ -63,7 +63,7 @@ heroImage: '../../assets/posts/aw139-hero.jpg'
 
 ## ③ 視覚錯誤の模式図
 
-<div class="rotor-illusion-fig" style="max-width:560px;margin:1.5em auto;">
+<div class="rotor-illusion-fig figure-scroll" style="max-width:560px;margin:1.5em auto;">
 <svg viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" width="100%" role="img" aria-label="メインローター径の視覚錯誤の模式図">
   <!-- Title -->
   <text x="280" y="28" text-anchor="middle" fill="#14304a" font-size="15" font-weight="bold">上から見たヘリコプター（模式図）</text>
