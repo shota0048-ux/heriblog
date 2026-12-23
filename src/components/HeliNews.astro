@@ -12,7 +12,7 @@ const { limit = 60, more = false } = Astro.props;
 		<li class="hn-status">ニュースを読み込み中…</li>
 	</ul>
 	<p class="hn-note">
-		Googleニュースから、見出しに「ヘリ」を含む記事を自動で集めています（毎日、朝7時と夕方5時に更新）。リンク先は各報道機関のサイトです。ヘリと関係の薄い記事が混ざることがあります。NEWは、前回の更新より後に出た記事です。<span class="hn-updated"></span>
+		GoogleニュースとBingニュースから、見出しに「ヘリ」を含む記事を自動で集めています（毎日、朝7時と夕方5時に更新）。リンク先は各報道機関のサイトです。ヘリと関係の薄い記事が混ざることがあります。NEWは、前回の更新より後に出た記事です。<span class="hn-updated"></span>
 	</p>
 	{more && <p class="hn-more"><a href="/news/">ヘリのニュースをもっと見る →</a></p>}
 </div>
