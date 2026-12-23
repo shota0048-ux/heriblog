@@ -38,7 +38,7 @@ heroImage: '../../assets/posts/spring-cold-vortex-2026-hero.jpg'
 
 ### 不安定な大気で何が起きるか
 
-<div class="cold-vortex-fig" style="max-width:520px;margin:1.5em auto;">
+<div class="cold-vortex-fig figure-scroll" style="max-width:520px;margin:1.5em auto;">
 <svg viewBox="0 0 500 460" xmlns="http://www.w3.org/2000/svg" width="100%" role="img" aria-label="上空寒気がもたらす不安定大気の模式図">
   <defs>
     <marker id="arrow-cv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">

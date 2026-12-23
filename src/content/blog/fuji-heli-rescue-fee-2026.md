@@ -295,10 +295,10 @@ AW139クラスの巡航時燃料流量として、おおむね違和感のない
 - 時事ドットコム「[閉山中の富士山遭難、ヘリ救助有料化へ　山梨県、登山届義務化も](https://www.jiji.com/jc/article?k=2026091400966&g=soc)」（2026年9月14日）
 - Daiichi-TV／Yahoo!ニュース「[閉山期間も相次ぐ“無謀な登山”　議論続けた静岡･山梨両県が対策案公表](https://news.yahoo.co.jp/articles/8c31cb4044f38c2b06cd87ecd7afd0eb25e13db1)」（2026年9月）
 - 時事ドットコム「[富士山の閉山期、ヘリ救助は有料化へ　山梨に足並みそろえる―静岡県](https://www.jiji.com/jc/article?k=2026100600919&g=pol)」（2026年10月6日）
-- テレビ静岡ニュース「[富士山の閉山期の防災ヘリ救助を有料化へ（静岡県）](https://topics.smt.docomo.ne.jp/article/suttv/region/suttv-39162)」（2026年10月5日）
+- テレビ静岡ニュース「富士山の閉山期の防災ヘリ救助を有料化へ（静岡県）（リンク切れ）」（2026年10月5日）
 - 共同通信／山陰中央新報「[富士山閉山期の救助、静岡もヘリ有料化へ](https://www.sanin-chuo.co.jp/articles/-/1090521)」（2026年10月2日）
 - 中日新聞「[富士山の救助費有料化、なぜ進まないのか](https://www.chunichi.co.jp/article/1270187)」
 - 東京新聞「[山岳救助ヘリ「有料化」すぐできない事情とは](https://www.tokyo-np.co.jp/article/484399)」
-- 伊勢新聞「[＜1年を振り返って2024＞松阪・選定療養費徴収　救急搬送23％減の効果](https://www.isenp.co.jp/2024/12/19/121768/)」
+- 伊勢新聞「＜1年を振り返って2024＞松阪・選定療養費徴収　救急搬送23％減の効果（リンク切れ）」
 - 松阪市「[三基幹病院における選定療養費について](https://www.city.matsusaka.mie.jp/soshiki/24/sennteiryouyouhi.html)」
 - Uri Gneezy and Aldo Rustichini, "[A Fine is a Price](https://rady.ucsd.edu/_files/faculty-research/uri-gneezy/fine.pdf)," *The Journal of Legal Studies*, Vol. 29, No. 1 (2000)

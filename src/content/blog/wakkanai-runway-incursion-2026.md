@@ -70,7 +70,7 @@ STVニュース北海道（2026年6月20日配信）などによると、**稚�
 
 ---
 
-*本記事の事実関係は、STVニュース北海道「重大インシデント受け国の事故調査官が現地に　滑走路作業員や小型機パイロット聴取へ」（2026年6月20日配信、[Yahoo!ニュース](https://news.yahoo.co.jp/articles/7481a533165e1ce7c712262544da0cf52d506cfe)）に基づきます。事故原因は調査中であり、後半の見解は筆者（現役ヘリコプターパイロット）個人のものです。*
+*本記事の事実関係は、STVニュース北海道「重大インシデント受け国の事故調査官が現地に　滑走路作業員や小型機パイロット聴取へ」（2026年6月20日配信、Yahoo!ニュース（リンク切れ））に基づきます。事故原因は調査中であり、後半の見解は筆者（現役ヘリコプターパイロット）個人のものです。*
 
 *ヒーロー画像：「Cessna 152 at Iba Airport」（小型機の例） by Ramon FVelasquez / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cessna_152_at_Iba_Airport_935006.jpg) / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)（本記事への掲載にあたりリサイズを行いました。写真はイメージで、本文の事案とは無関係です）*
 

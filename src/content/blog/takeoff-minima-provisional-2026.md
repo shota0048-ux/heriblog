@@ -263,6 +263,6 @@ AD 1.1.6.10.1.3 3) は、まず<strong>区分</strong>から始まる。
 
 - 「離陸の最低気象条件（Take off MINIMA）徹底解説」パイロットガイド [https://pilot-guide-jp.com/離陸の最低気象条件（take-off-minima）　徹底解説/](https://pilot-guide-jp.com/%E9%9B%A2%E9%99%B8%E3%81%AE%E6%9C%80%E4%BD%8E%E6%B0%97%E8%B1%A1%E6%9D%A1%E4%BB%B6%EF%BC%88take-off-minima%EF%BC%89%E3%80%80%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC/)
 - 国土交通省「運航規程審査要領細則」 [https://www.mlit.go.jp/notice/noticedata/pdf/20190717/FS104-03.pdf](https://www.mlit.go.jp/notice/noticedata/pdf/20190717/FS104-03.pdf)
-- AIM-J（NPO法人AIM-J編纂協会）管制方式基準改正の要点と解説 [http://www.japa-shibu.jp/japa/topics/2008/0722aimj_rinji.pdf](http://www.japa-shibu.jp/japa/topics/2008/0722aimj_rinji.pdf)
+- AIM-J（NPO法人AIM-J編纂協会）管制方式基準改正の要点と解説（リンク切れ）
 
 **画像出典**：Wikimedia Commons "The runway lights shining through the fog were fascinating" by shankar s.（CC BY 2.0）

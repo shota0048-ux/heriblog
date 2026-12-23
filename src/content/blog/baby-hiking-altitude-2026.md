@@ -128,12 +128,12 @@ CDCのイエローブック（渡航者向け医学ガイド）は、子ども�
 
 ### 参考・出典
 
-- 名古屋テレビ「子どもの高山病のサイン 推奨標高・年齢は4段階」（国際山岳医・大城和恵医師） [https://www.nagoyatv.com/news/?id=030025](https://www.nagoyatv.com/news/?id=030025)
+- 名古屋テレビ「子どもの高山病のサイン 推奨標高・年齢は4段階」（国際山岳医・大城和恵医師）（リンク切れ）
 - 山岳医療救助機構「子供と高山病」 [https://sangakui.jp/medical-info/cata02/post.html](https://sangakui.jp/medical-info/cata02/post.html)
 - Recommendations for mountain travel and altitude acclimation in pediatric populations: a French Delphi study（Archives de Pédiatrie） [https://www.sciencedirect.com/science/article/abs/pii/S0929693X25001071](https://www.sciencedirect.com/science/article/abs/pii/S0929693X25001071)
 - CDC Yellow Book "Traveling Safely with Infants and Children" [https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html](https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html)
 - UIAA "Children at Altitude: Essential Advice" [https://www.theuiaa.org/children-at-altitude-essential-advice/](https://www.theuiaa.org/children-at-altitude-essential-advice/)
-- 山と溪谷社/日本山岳遺産「子ども安全 登山マニュアル」（必要水分量ほか） [https://sangakuisan.yamakei.co.jp/column-a/01/family-hike02.html](https://sangakuisan.yamakei.co.jp/column-a/01/family-hike02.html)
+- 山と溪谷社/日本山岳遺産「子ども安全 登山マニュアル」（必要水分量ほか）（リンク切れ）
 - LANTERN「子供と登山は何歳から？」（ベビーキャリアの使用月齢） [https://www.lantern.camp/?p=68844](https://www.lantern.camp/?p=68844)
 - ヤマレコ「子連れの高所登山（2400m以上）」（エスケープの重要性に関する議論） [https://www.yamareco.com/modules/plzXoo/index.php?action=detail&qid=4459](https://www.yamareco.com/modules/plzXoo/index.php?action=detail&qid=4459)
 

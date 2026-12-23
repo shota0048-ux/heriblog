@@ -5,7 +5,7 @@ import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
 import PostGrid from '../../components/PostGrid.astro';
 import Pagination from '../../components/Pagination.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
+import { SITE_TITLE } from '../../consts';
 
 const PAGE_SIZE = 12;
 const allPosts = (await getCollection('blog')).sort(
@@ -18,7 +18,7 @@ const posts = allPosts.slice(0, PAGE_SIZE);
 <!doctype html>
 <html lang="ja">
 	<head>
-		<BaseHead title={`記事一覧 | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
+		<BaseHead title={`記事一覧 | ${SITE_TITLE}`} description={`ヘリブログの全${allPosts.length}記事を新しい順に並べた一覧です。航空事故の解説、ヘリの機体や装備、気象、法規の改正、資格・訓練などを、現役ヘリコプターパイロットが書いています。`} />
 		<style>
 			main {
 				max-width: 1080px;

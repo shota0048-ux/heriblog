@@ -66,7 +66,7 @@ heroImage: '../../assets/posts/noto-pokemon-airport-hero.jpg'
 
 **出典**
 
-- 朝日新聞（Yahoo!ニュース）「世界初の『ポケモン空港』きょう開港　能登の未来に向けた出発点に」 [https://news.yahoo.co.jp/articles/5509f6057b51c3a8ce92601c7b6500277577790b](https://news.yahoo.co.jp/articles/5509f6057b51c3a8ce92601c7b6500277577790b)
+- 朝日新聞（Yahoo!ニュース）「世界初の『ポケモン空港』きょう開港　能登の未来に向けた出発点に」（リンク切れ）
 - 石川県プレスリリース（PR TIMES）「『のと里山ポケモン・ウィズ・ユー空港』7月7日（火）OPEN！！」 [https://prtimes.jp/main/html/rd/p/000000093.000127255.html](https://prtimes.jp/main/html/rd/p/000000093.000127255.html)
 - 地球の歩き方「世界初のポケモン空港が誕生！『のと里山ポケモン・ウィズ・ユー空港』が7月7日オープン」 [https://www.arukikata.co.jp/webmagazine/383317/](https://www.arukikata.co.jp/webmagazine/383317/)
 

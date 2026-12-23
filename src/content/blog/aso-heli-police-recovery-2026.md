@@ -64,7 +64,7 @@ heroImage: '../../assets/posts/aso-heli-police-recovery-hero.jpg'
 
 ---
 
-*本記事の事実関係は、熊本日日新聞「熊本県警が機体引き上げへ　阿蘇ヘリ事故　6月15日にも着手、8月末までの完了目指す」（2026年6月13日配信、[Yahoo!ニュース](https://news.yahoo.co.jp/articles/1df750920a91bc8276d4bb6235fca52d0dcf5564)）に基づきます。後半の論評は筆者（現役ヘリコプターパイロット）個人の見解です。*
+*本記事の事実関係は、熊本日日新聞「熊本県警が機体引き上げへ　阿蘇ヘリ事故　6月15日にも着手、8月末までの完了目指す」（2026年6月13日配信、Yahoo!ニュース（リンク切れ））に基づきます。後半の論評は筆者（現役ヘリコプターパイロット）個人の見解です。*
 
 *ヒーロー画像：「Crater of Mount Nakadake from Saigandenji」（阿蘇中岳火口） by そらみみ / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crater_of_Mount_Nakadake_from_Saigandenji.JPG) / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)（本記事への掲載にあたりリサイズを行いました）*
 

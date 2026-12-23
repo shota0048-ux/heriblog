@@ -6,7 +6,10 @@ interface Props {
 }
 
 const { headings } = Astro.props;
-const tocHeadings = headings.filter(h => h.depth >= 2 && h.depth <= 3);
+// 見出しに付くリンク印「 #」（astro.config.mjs の rehypeAutolinkHeadings）は目次に出さない
+const tocHeadings = headings
+	.filter(h => h.depth >= 2 && h.depth <= 3)
+	.map(h => ({ ...h, text: h.text.replace(/ #$/, '') }));
 ---
 
 {tocHeadings.length > 0 && (

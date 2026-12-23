@@ -69,10 +69,22 @@ img, svg, video, iframe {
 	max-width: 100%;
 	height: auto;
 }
-.prose table,
 .prose pre {
 	max-width: 100%;
 	overflow-x: auto;
+}
+/* 表と図を包む箱（src/plugins/rehype-scroll-box.mjs が付ける） */
+.table-scroll,
+.figure-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+.table-scroll {
+	margin: 1.5em 0;
+}
+.table-scroll > table {
+	margin: 0;
 }
 
 main {
@@ -266,6 +278,21 @@ li {
 	}
 	th, td {
 		padding: 0.5em 0.6em;
+	}
+	/* 図は縮めると文字が読めないので、元の大きさのまま横に動かして見る */
+	.figure-scroll > svg {
+		width: 560px !important;
+		min-width: 560px;
+		max-width: none;
+	}
+	.figure-scroll::before {
+		content: "図は横に動かせます →";
+		display: block;
+		position: sticky;
+		left: 0;
+		font-size: 0.75rem;
+		line-height: 1.6;
+		color: var(--color-text-muted);
 	}
 	.prose p {
 		margin-bottom: 1.2em;

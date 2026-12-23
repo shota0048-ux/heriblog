@@ -52,7 +52,7 @@ heroImage: '../../assets/posts/runway-occupancy-awareness-2026-hero.jpg'
 
 事故後、滑走路占有監視支援機能は **3段階に分けて強化**されてきました。
 
-<div class="roa-timeline" style="max-width:520px;margin:1.5em auto;">
+<div class="roa-timeline figure-scroll" style="max-width:520px;margin:1.5em auto;">
 <svg viewBox="0 0 500 720" xmlns="http://www.w3.org/2000/svg" width="100%" role="img" aria-label="滑走路占有監視支援機能の段階的強化">
   <defs>
     <marker id="arrow-roa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">

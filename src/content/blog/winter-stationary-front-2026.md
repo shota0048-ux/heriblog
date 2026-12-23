@@ -220,8 +220,8 @@ heroImage: '../../assets/posts/winter-stationary-front-hero.jpg'
 - 日本気象協会 tenki.jp「[わずか1日で250ミリ超の大雨　九州で12月の記録を大幅に更新　7日も雨量が増加](https://tenki.jp/forecaster/y_nakagawa/2026/12/07/41559.html)」2026年12月7日
 - 日本気象協会 tenki.jp「[【速報】東京は約150年で最も雨の多い年に　88年ぶりに記録を更新　要因は](https://news.yahoo.co.jp/articles/0504f978d949125dcb5d03fafb437f4b03aabb6a)」2026年12月8日（Yahoo!ニュース）
 - ウェザーニュース「[12月として異例の大雨　すでに70地点以上で観測史上1位を更新](https://weathernews.jp/news/202612/060111/)」2026年12月6日
-- 毎日新聞「[九州北部、12月に記録的大雨　8日午前にかけて大気不安定](https://news.yahoo.co.jp/articles/db01eb6e9cdc7cbe5749edb8d2b8668bb942e839)」2026年12月6日（Yahoo!ニュース）
+- 毎日新聞「九州北部、12月に記録的大雨　8日午前にかけて大気不安定（リンク切れ）」2026年12月6日（Yahoo!ニュース）
 - 共同通信「[西日本、12月として異例の大雨　前線と低気圧の影響、大気不安定](https://news.yahoo.co.jp/articles/d47aca49df4dfcc7d04809704f0edb1e85ab5f70)」2026年12月6日（Yahoo!ニュース）
-- NHK「[熊本 阿蘇地方と大分県西部に線状降水帯直前予測を発表 気象庁](https://news.web.nhk/newsweb/na/nd-20261206de87224)」2026年12月6日
+- NHK「熊本 阿蘇地方と大分県西部に線状降水帯直前予測を発表 気象庁（リンク切れ）」2026年12月6日
 - 気象庁「[日々の天気図](https://www.data.jma.go.jp/yoho/data/hibiten/2019/1912.pdf)」2005〜2025年の11月号・12月号（リンクは2019年12月号。ほかの年月も同じ場所にあります）
 - Yahoo!天気「[お天気コラム　季節を彩るさまざまな「梅雨」](https://weather.yahoo.co.jp/weather/promo/column/knowledge/tsuyu.html)」

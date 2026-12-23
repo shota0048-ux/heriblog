@@ -87,7 +87,7 @@ heroImage: '../../assets/posts/jal-crew-alcohol-hero.jpg'
 
 ---
 
-*本記事の事実関係は、日テレNEWS NNN「CAの飲酒『事実を隠ぺい』国交省が日本航空を厳重注意 規定を約3時間超えて飲酒」（2026年6月12日配信、[Yahoo!ニュース](https://news.yahoo.co.jp/articles/e1f14d406e7c704732229fe1734e049569c80931)）に基づきます。心理や対策に関する記述は一般的な解説・筆者（現役ヘリコプターパイロット）の見解であり、当該個人の事情を断定するものではありません。*
+*本記事の事実関係は、日テレNEWS NNN「CAの飲酒『事実を隠ぺい』国交省が日本航空を厳重注意 規定を約3時間超えて飲酒」（2026年6月12日配信、Yahoo!ニュース（リンク切れ））に基づきます。心理や対策に関する記述は一般的な解説・筆者（現役ヘリコプターパイロット）の見解であり、当該個人の事情を断定するものではありません。*
 
 *ヒーロー画像：「Drivesafe Breathalyzer」（アルコール検知器の例） by Raimond Spekking / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drivesafe_Breathalyzer-92752.jpg) / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)（本記事への掲載にあたりリサイズを行いました。写真は本文の事案とは無関係です）*
 

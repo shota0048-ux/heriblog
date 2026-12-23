@@ -102,7 +102,7 @@ A-SMGCSは理想的ですが、高価すぎて届かない空港がある。そ�
 
 **出典**
 
-- STVニュース北海道「新千歳空港で『デジタル安全バリア』試験運用」（2026年7月） [https://topics.smt.docomo.ne.jp/amp/article/stv/region/stv-2026072202151682](https://topics.smt.docomo.ne.jp/amp/article/stv/region/stv-2026072202151682)
+- STVニュース北海道「新千歳空港で『デジタル安全バリア』試験運用」（2026年7月）（リンク切れ）
 - 電子航法研究所「滑走路における誤進入およびコンフリクト検出方式について（A-SMGCS）」 [https://www.enri.go.jp/jp/event/enri_seminar/doc/2007/18-1.pdf](https://www.enri.go.jp/jp/event/enri_seminar/doc/2007/18-1.pdf)
 - 国土交通省「滑走路占有監視支援機能（管制官に対する注意喚起システム）を強化します」 [https://www.mlit.go.jp/report/press/kouku13_hh_000166.html](https://www.mlit.go.jp/report/press/kouku13_hh_000166.html)
 

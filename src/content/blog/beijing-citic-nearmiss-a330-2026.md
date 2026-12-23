@@ -73,7 +73,7 @@ FlightRadar24の航跡データをもとにした報道の内容を整理する�
 **出典**
 
 - Bloomberg「北京の高層ビルに衝突した小型機、直前に海南航空旅客機とニアミス」（2026年7月2日） [https://www.bloomberg.com/jp/news/articles/2026-07-02/THJQ6NKJH6V400](https://www.bloomberg.com/jp/news/articles/2026-07-02/THJQ6NKJH6V400)
-- 同記事（Yahoo!ニュース転載） [https://news.yahoo.co.jp/articles/0ea69e5ae190a0ff54257d77d27719ac934886a6](https://news.yahoo.co.jp/articles/0ea69e5ae190a0ff54257d77d27719ac934886a6)
+- 同記事（Yahoo!ニュース転載）（リンク切れ）
 - ライブドアニュース「中国・北京で小型機などの飛行制限」（2026年7月1日） [https://news.livedoor.com/topics/detail/31712908/](https://news.livedoor.com/topics/detail/31712908/)
 
 **画像出典**：Wikimedia Commons "B-303Z Airbus A330-343E Hainan Airlines, Manchester" by Ian Gratton（CC BY 2.0）。海南航空A330型機の一例で、当該便の機体ではありません。

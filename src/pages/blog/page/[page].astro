@@ -5,7 +5,7 @@ import Footer from '../../../components/Footer.astro';
 import Header from '../../../components/Header.astro';
 import PostGrid from '../../../components/PostGrid.astro';
 import Pagination from '../../../components/Pagination.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../../../consts';
+import { SITE_TITLE } from '../../../consts';
 
 export async function getStaticPaths() {
 	const PAGE_SIZE = 12;
@@ -37,7 +37,7 @@ const { posts, currentPage, totalPages, totalCount } = Astro.props;
 	<head>
 		<BaseHead
 			title={`記事一覧（${currentPage}/${totalPages}）| ${SITE_TITLE}`}
-			description={SITE_DESCRIPTION}
+			description={`ヘリブログの記事一覧、${currentPage}ページ目（全${totalPages}ページ）です。「${posts[0].data.title}」ほか${posts.length}本を新しい順に並べています。`}
 		/>
 		<style>
 			main {

@@ -312,7 +312,7 @@ FAQから、実務上の注意点です。
 ### 出典
 
 - 国土交通省「[技能発揮訓練 トップページ](https://www.mlit.go.jp/koku/koku_tk10_crm_000001.html)」「[概要と受講の流れ](https://www.mlit.go.jp/koku/koku_tk10_crm_000002.html)」「[FAQ（よくある質問）](https://www.mlit.go.jp/koku/koku_tk10_crm_000005.html)」「[制度施行日・経過措置](https://www.mlit.go.jp/koku/koku_tk10_crm_000006.html)」
-- 国土交通省「[技能発揮訓練 登録訓練機関一覧](https://www.mlit.go.jp/koku/content/002003040.pdf)」（令和8年8月31日時点、追記は9月30日時点）
+- 国土交通省「[技能発揮訓練 登録訓練機関一覧](https://www.mlit.go.jp/koku/koku_tk10_crm_000004.html)」（令和8年8月31日時点、追記は9月30日時点）
 - 公益社団法人日本航空機操縦士協会「[JAPA セミナー/講習会：技能発揮訓練](https://member2.japa.or.jp/seminar/detail.php?sid=1)」（2026年10月29日確認）
 - 航空法（昭和27年法律第231号）第71条の5・第71条の6（[e-Gov法令検索](https://laws.e-gov.go.jp/law/327AC0000000231)）
 - AIP Japan RJSF AD 2.17（2026年9月3日版）

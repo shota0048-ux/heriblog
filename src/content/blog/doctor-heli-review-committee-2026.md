@@ -90,6 +90,6 @@ heroImage: '../../assets/posts/doctor-heli-review-committee-hero.jpg'
 - 先端教育オンライン「ドクターヘリ検討会を7月中に設置　厚生労働省」（2026年6月29日） [https://www.sentankyo.jp/articles/de1dc670-ef0b-4b7c-a02c-0554ec10576f](https://www.sentankyo.jp/articles/de1dc670-ef0b-4b7c-a02c-0554ec10576f)
 - NHK「ドクターヘリ運休　7月中にも検討会立ち上げ対応策検討　厚労省」 [https://www3.nhk.or.jp/news/](https://www3.nhk.or.jp/news/)
 - 事業構想オンライン「ドクターヘリ検討会を7月中に設置 厚生労働省」 [https://www.projectdesign.jp/articles/news/aac4678a-572d-4671-b5de-91df1905f0b4](https://www.projectdesign.jp/articles/news/aac4678a-572d-4671-b5de-91df1905f0b4)
-- 神戸新聞「ドクターヘリ検討会設置へ　運休受け、安定運航議論」 [https://www.kobe-np.co.jp/news/zenkoku/compact/202606/0020520637.shtml](https://www.kobe-np.co.jp/news/zenkoku/compact/202606/0020520637.shtml)
+- 神戸新聞「ドクターヘリ検討会設置へ　運休受け、安定運航議論」（リンク切れ）
 
 **画像出典**：Wikimedia Commons "Airbus Helicopters EC135P3 JA840H Doctor-Heli in Nagasaki" by Houjyou-Minori（CC0 / パブリックドメイン）

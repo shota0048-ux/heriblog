@@ -134,7 +134,7 @@ heroImage: '../../assets/posts/helicopter-training-japan-2026-hero.jpg'
 
 実際の訓練は、ピストン → タービンの順にステップアップしていきます。
 
-<div class="training-flow">
+<div class="training-flow figure-scroll">
 <svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ヘリ訓練のフロー図">
   <defs>
     <marker id="arrow-tr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">

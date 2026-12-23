@@ -150,7 +150,7 @@ FNNの記事でも、2026年に日本に来た台風では、進路予想で従�
 - ウェザーニュース「[台風30号 北東に転向する計算結果増加 高気圧の勢力予想に変化](https://weathernews.jp/news/202610/200161/)」（2026年10月20日）
 - ウェザーニュース「[猛烈な台風30号(チャンパー) 中心気圧が900hPaに 週後半に沖縄接近](https://weathernews.jp/news/202610/210041/)」（2026年10月21日）
 - ウェザーニュース「[台風30号の数値シミュレーションの変化 AI予測モデルの計算結果が安定](https://weathernews.jp/news/202610/210161/)」（2026年10月21日）
-- FNNプライムオンライン「[台風30号の進路予想で試される従来予想モデルとAIの実力 欧米ではすでにAI予想も 日本は未導入](https://news.yahoo.co.jp/articles/1e67a84e097942d3fae4192ea4c31d54e5e02e87)」（2026年10月20日）
+- FNNプライムオンライン「台風30号の進路予想で試される従来予想モデルとAIの実力 欧米ではすでにAI予想も 日本は未導入（リンク切れ）」（2026年10月20日）
 - The Weather Network「[This AI weather model helped predict 2025's huge hurricanes](https://www.theweathernetwork.com/en/news/weather/severe/this-ai-weather-model-helped-forecasters-predict-2025s-huge-hurricanes)」——NHCの2025年シーズン検証の紹介
 - Nature「[Operational tropical cyclone forecasting with AI](https://www.nature.com/articles/s41586-026-10953-2)」
 - 「[An Operations-Based Evaluation of Tropical Cyclone Track and Intensity Forecasts from Artificial Intelligence Weather Prediction Models](https://journals.ametsoc.org/view/journals/aies/4/4/AIES-D-24-0085.1.xml)」*Artificial Intelligence for the Earth Systems*, 4(4), 2025
