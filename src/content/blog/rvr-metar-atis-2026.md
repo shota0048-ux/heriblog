@@ -2,10 +2,13 @@
 title: 'RVR（滑走路視距離）とは——METARとATISでの「報じられ方」を読み解く'
 description: '低視程での離着陸を左右するRVR（滑走路視距離）。前方散乱計や透過率計でどう測り、なぜ地上視程より優先されるのか。そして実務で一番わからないのが「表記」だ。METARのR28/0600U、M/Pの意味、V（変動）、フィート表記、ATISでの読み上げまで、現役パイロットが具体例で解説する。'
 pubDate: '2026-07-01'
+updatedDate: '2026-12-24'
 category: '基礎知識'
 tags: ['IFR', '気象']
 heroImage: '../../assets/posts/rvr-metar-atis-hero.jpg'
 ---
+
+> <strong>〔訂正・2026年12月24日〕</strong>管制官が3点のRVRを通報するときの用語を「rollout」としていましたが、日本の用語は「stop end」です。日本のMETARでの通報の範囲と間隔も書き足しました。
 
 霧の朝、滑走路の端に立って前を見る。滑走路灯がいくつ見えるか——その「見える距離」を数値にしたものが<strong>RVR（Runway Visual Range／滑走路視距離）</strong>だ。低視程での離着陸ができるかどうかは、多くの場合この一つの数字で決まる。
 
@@ -29,6 +32,8 @@ RVRは、**滑走路中心線上にいるパイロットが、滑走路の表示
 - 滑走路灯の**光度設定**によっても見える距離は変わるため、RVRの算出にはその時の灯火光度が反映される。
 
 報告できる値には上限・下限がある。国際的には**最大2,000m（または6,500ft）まで**で、それ以上は「2,000m超」としてしか出さない。ここが後述の `P`（above）につながる。
+
+日本のMETARでは、視程が1,500m以下のとき、または着陸に使える滑走路のRVR（10分間平均）が観測できる上限（装置により2,000mか1,800m）以下のときに、RVRを付ける。値の刻みは、上限が2,000mの装置で400mまで25m、800mまで50m、それを超えると100mだ。METARに載るのは、着陸に使っている滑走路の<strong>接地帯</strong>を代表する値になる。
 
 ## METARでの報じられ方——ここが本題
 
@@ -107,7 +112,7 @@ R24L/0550V0800D
 RVRは電文（METAR）だけでなく、**ATISや管制官の音声**でもリアルタイムに伝えられる。低視程時にこそ効いてくる情報だ。
 
 - **ATIS**：視程が悪化してRVRが観測される状況になると、ATISの気象情報にRVRが含まれる。読み上げは概ね「**アールブイアール ランウェイ34L 600メートル**（RVR runway 34L 600 meters）」のように、**滑走路を明示して値を読む**形。複数滑走路や接地帯／停止端で別々に出ることもある。
-- **管制官からの通報**：さらに視程が変化する局面では、管制官が進入・着陸機に対して最新RVRを口頭で伝える。「RVR touchdown 550, midpoint 600, rollout 700」のように**3点の値**を続けて言うこともある。
+- **管制官からの通報**：さらに視程が変化する局面では、管制官が進入・着陸機に対して最新RVRを口頭で伝える。「Runway 34 RVR touchdown 700 meters, midpoint 600 meters, stop end 550 meters」のように、**接地帯・中間・停止端の3点の値**を続けて言うこともある。
 - **デジタルATIS（D-ATIS）**：音声に加え、データリンクで文字としてコックピットに届く。低視程運用では、聞き違いのない文字情報の価値が高い。→ 詳しくは[D-ATISの記事](/blog/datis-2026/)で。
 
 実務では、「ATISで大枠のRVRをつかみ、進入直前に管制官の最新値で最終判断する」という二段構えになる。RVRは**分刻みで動く**数字だからだ。
@@ -133,7 +138,7 @@ RVRは電文（METAR）だけでなく、**ATISや管制官の音声**でもリ�
 ### 関連記事
 
 - [D-ATISとは——音声ATISからデジタルATISへ、コックピットに「気象と滑走路」を届ける仕組み](/blog/datis-2026/)
-- [「グライドパス停止線」とは何か——ILSの電波を守る誘導路の停止線と、令和6年の運用見直し](/blog/glidepath-holdline-2026/)
+- [「グライドパス停止線」とは何か——ILSの電波を守る誘導路の停止線と「CROSS GP HOLD LINE」](/blog/glidepath-holdline-2026/)
 - [「もう少しだけ」が命取り——霧の中のヘリコプター飛行が教えてくれること](/blog/hikou-kiroku-01/)
 
 ---
@@ -141,6 +146,8 @@ RVRは電文（METAR）だけでなく、**ATISや管制官の音声**でもリ�
 **出典**
 
 - 気象庁（那覇空港）「滑走路視距離観測装置」 [https://www.jma-net.go.jp/naha-airport/kansoku/rvr/rvr.html](https://www.jma-net.go.jp/naha-airport/kansoku/rvr/rvr.html)
+- 気象庁「航空気象通報式 第3版」（令和7年8月7日 追録第17号まで） [PDF](https://www.jma.go.jp/jma/kishou/books/tsuhoshiki/koukuu/koukuu3_17.pdf)
+- 国土交通省航空局「第５管制業務処理規程（令和8年3月版）」 [PDF](https://www.japa.or.jp/wp-content/uploads/2026/03/c0bc9dbbdfb6437e2c073a0a77617540.pdf)
 - 滑走路視距離（Wikipedia 日本語版） [https://ja.wikipedia.org/wiki/滑走路視距離](https://ja.wikipedia.org/wiki/%E6%BB%91%E8%B5%B0%E8%B7%AF%E8%A6%96%E8%B7%9D%E9%9B%A2)
 - SKYbrary "Meteorological Aerodrome Report (METAR)" [https://skybrary.aero/articles/meteorological-aerodrome-report-metar](https://skybrary.aero/articles/meteorological-aerodrome-report-metar)
 - IVAO Documentation "Runway visual range (RVR)" [https://wiki.ivao.aero/en/home/training/main/rvr](https://wiki.ivao.aero/en/home/training/main/rvr)

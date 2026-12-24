@@ -134,4 +134,4 @@ heroImage: '../../assets/posts/ais-review-190-hero.jpg'
 
 - [AIPの改訂が一目でわかる「AIS Review」——航空情報センターの広報誌を知っていますか](/blog/ais-review-aip-2026/)
 - [ヘリパイロットが毎日使うためにNOTAM地図サービスを作りました（無料・全国対応）](/blog/notam-map-service-2026/)
-- [「グライドパス停止線」とは何か——ILSの電波を守る誘導路の停止線と、令和6年の運用見直し](/blog/glidepath-holdline-2026/)
+- [「グライドパス停止線」とは何か——ILSの電波を守る誘導路の停止線と「CROSS GP HOLD LINE」](/blog/glidepath-holdline-2026/)
