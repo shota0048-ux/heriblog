@@ -321,12 +321,12 @@ RAIM予測の提供については、<strong>AIP ENR 4.2「特別航法施設」
 
 | 項目 | AIPの記載（RAIM予測情報） |
 |---|---|
-| **対象の装置** | TSO-C129・C129a、または同等と認められた装置 |
-| **計算の前提** | <strong>SA ON、Baro-Aidingなし、マスクアングル5°、FD機能</strong>（RNP 0.2未満が必要なRNP AR進入だけはSA OFF） |
-| **定時予測** | 毎日0時（JST）までに、0時から<strong>72時間後まで</strong>を予測。RAIM機能が<strong>5分を超えて</strong>使えないと予測される時間帯を計算 |
-| **臨時予測** | GPS衛星に突発的な不具合が起きたとき |
-| **アラートリミット** | 進入 0.3NM、ターミナル 1NM、エンルート 2NM（RNP AR進入は方式ごとのRNP値） |
-| **ノータム** | 進入・ターミナルは0時（JST）から48時間後まで。エンルートでアウテージがあるときは、ウェブサイトを参照するよう<strong>ノータムRJJJ</strong>で通知 |
+| <strong style="white-space:nowrap">対象の装置</strong> | TSO-C129・C129a、または同等と認められた装置 |
+| <strong style="white-space:nowrap">計算の前提</strong> | <strong>SA ON、Baro-Aidingなし、マスクアングル5°、FD機能</strong>（RNP 0.2未満が必要なRNP AR進入だけはSA OFF） |
+| <strong style="white-space:nowrap">定時予測</strong> | 毎日0時（JST）までに、0時から<strong>72時間後まで</strong>を予測。RAIM機能が<strong>5分を超えて</strong>使えないと予測される時間帯を計算 |
+| <strong style="white-space:nowrap">臨時予測</strong> | GPS衛星に突発的な不具合が起きたとき |
+| <strong style="white-space:nowrap">アラートリミット</strong> | 進入 0.3NM、ターミナル 1NM、エンルート 2NM（RNP AR進入は方式ごとのRNP値） |
+| <strong style="white-space:nowrap">ノータム</strong> | 進入・ターミナルは0時（JST）から48時間後まで。エンルートでアウテージがあるときは、ウェブサイトを参照するよう<strong>ノータムRJJJ</strong>で通知 |
 
 つまり、<strong>ノータムで出てくるRAIM予測は、FD・マスク5°・Baro-Aidingなし・SA ON</strong>という条件で計算されたものです。自機の装置の条件が違えば、この画面で見るマスも変わります。
 
