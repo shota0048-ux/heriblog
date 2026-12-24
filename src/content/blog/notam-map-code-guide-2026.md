@@ -2,6 +2,7 @@
 title: 'NOTAM Map Japan に「NOTAMコード検索」と「NOTAMの読み方」を追加しました'
 description: 'NOTAM Map Japan に、Q行のNOTAMコード（QMRLC・QWHLWなど）を日本語に解読する「NOTAMコード検索」と、実際のNOTAMを例にQ行・A〜G項を1行ずつ解説する「NOTAMの読み方」のページを追加しました。登録不要・無料です。'
 pubDate: '2026-10-03'
+updatedDate: '2026-12-24'
 category: 'そのほか'
 heroImage: '../../assets/posts/notam-map-code-guide-hero.jpg'
 ---
@@ -45,7 +46,7 @@ Q行の2項目目、**「Q＋5文字」をそのまま入れると解読**しま
 
 | 入力 | 動き |
 |---|---|
-| `QMRLC`（Q＋5文字） | 主題と状態に分けて解読 |
+| `QMRLC`（Qを含む5文字） | 主題と状態に分けて解読 |
 | `MRLC`（4文字） | Q を省いてもOK |
 | `LC`（2文字） | **主題と状態の両方から**探す。`LC` なら「滑走路中心線灯（主題）」と「閉鎖（状態）」の両方が出ます |
 | `滑走路`・`closed` | 日本語・英語の言葉でも探せます |

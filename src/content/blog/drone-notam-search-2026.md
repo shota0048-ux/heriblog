@@ -2,10 +2,13 @@
 title: '「RJDR」では出てこない——SWIMで無人航空機のノータムを探す方法'
 description: 'デジタルノータムリクエストサービスで無人機のノータムを探そうとして「検索結果がありません」になった人へ。国内形式のロケーションや国内ノータム番号では引けません。FIRはRJJJ、シリーズはU、飛行場分まで含めるならノータムコードWU。日時はUTC。AIS Review第193号のQ&Aをもとに、検索条件と表示の使い分けを整理しました。'
 pubDate: '2026-09-06'
+updatedDate: '2026-12-24'
 category: '基礎知識'
 tags: ['ドローン', '航空安全']
 heroImage: '../../assets/posts/drone-notam-search-hero.jpg'
 ---
+
+> <strong>〔訂正・2026年12月24日〕</strong>ノータムコードの「状態」を示す位置を「3・4文字目」と書いていましたが、正しくは<strong>4・5文字目</strong>です（<code>QWULW</code>なら、WUが主題、LWが状態）。
 
 先日、[SWIMでノータムを調べる3つの方法](/blog/swim-notam-howto-2026/)という記事を書きました。その続きです。
 
@@ -42,7 +45,7 @@ heroImage: '../../assets/posts/drone-notam-search-hero.jpg'
 
 ### ノータムコード「WU」
 
-ノータムコードは、ノータムの<strong>主題（2・3文字目）</strong>と<strong>状態（3・4文字目）</strong>を示すコードです。<strong>無人航空機は2・3文字目に「WU」</strong>を使います。
+ノータムコードは、ノータムの<strong>主題（2・3文字目）</strong>と<strong>状態（4・5文字目）</strong>を示すコードです。<strong>無人航空機は2・3文字目に「WU」</strong>を使います。
 
 実際の検索結果を見ると、ノータムコードは`QWULW`のような形になっています。この`WU`を指定すると、**飛行場に関するものも一緒に拾える**わけです。
 

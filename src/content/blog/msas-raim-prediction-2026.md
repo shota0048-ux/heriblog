@@ -2,6 +2,7 @@
 title: 'RAIM予測はどこで見るのか——国交省「MSAS/RAIM Prediction information of JAPAN」の使い方'
 description: 'サーキュラー5-005は「RAIMが5分を超えて失われると予測される場合」の処置を定めていますが、その予測をどこで見るのかまでは書いていません。答えは国土交通省航空局のMSAS/RAIM予測情報サービスです。ログイン不要で見られるSummary画面の読み方、FDとFDEで結果がどれだけ変わるか、マスク角とBaro-Aidingの効き方、NANUの読み方までを、実際の画面で確かめました。'
 pubDate: '2026-09-20'
+updatedDate: '2026-12-24'
 category: '基礎知識'
 tags: ['IFR', '航空安全']
 heroImage: '../../assets/posts/msas-raim-hero.jpg'
@@ -314,6 +315,23 @@ RNP 2.0 → 1.0 → 0.3 と進むにつれて赤が増えます。当然とい�
 
 なお「SA ON / SA Aware」は、GPSの<strong>SA（Selective Availability：意図的な精度劣化）</strong>を想定するかどうかの区別です。SAは2000年に停波され、現行のGPS III衛星にはSA機能自体が実装されていません。**SA Awareのほうが実態に近い**設定になります。
 
+## AIPには、予測の前提が書いてある
+
+RAIM予測の提供については、<strong>AIP ENR 4.2「特別航法施設」</strong>にも記載があります（2026年12月24日に追記）。この画面のどのマスを見るかを決めるうえで、役に立つ内容です。
+
+| 項目 | AIPの記載（RAIM予測情報） |
+|---|---|
+| **対象の装置** | TSO-C129・C129a、または同等と認められた装置 |
+| **計算の前提** | <strong>SA ON、Baro-Aidingなし、マスクアングル5°、FD機能</strong>（RNP 0.2未満が必要なRNP AR進入だけはSA OFF） |
+| **定時予測** | 毎日0時（JST）までに、0時から<strong>72時間後まで</strong>を予測。RAIM機能が<strong>5分を超えて</strong>使えないと予測される時間帯を計算 |
+| **臨時予測** | GPS衛星に突発的な不具合が起きたとき |
+| **アラートリミット** | 進入 0.3NM、ターミナル 1NM、エンルート 2NM（RNP AR進入は方式ごとのRNP値） |
+| **ノータム** | 進入・ターミナルは0時（JST）から48時間後まで。エンルートでアウテージがあるときは、ウェブサイトを参照するよう<strong>ノータムRJJJ</strong>で通知 |
+
+つまり、<strong>ノータムで出てくるRAIM予測は、FD・マスク5°・Baro-Aidingなし・SA ON</strong>という条件で計算されたものです。自機の装置の条件が違えば、この画面で見るマスも変わります。
+
+SBASを使う装置（TSO-C145・C146）向けには、同じENR 4.2に<strong>MSASの予測情報</strong>が別に定められていて、MSASの航法サービスが提供できないときもノータムRJJJで通知されます。
+
 ## ログインなしで見られるのは、ここまで
 
 ここまでが、**アカウントなしで誰でも見られる範囲**です。
@@ -383,5 +401,6 @@ RNP 2.0 → 1.0 → 0.3 と進むにつれて赤が増えます。当然とい�
 
 - 国土交通省航空局「[MSAS/RAIM Prediction information of JAPAN](https://msas-raim.mlit.go.jp/gpm/summary.html)」（Summary画面／2026年9月20日確認）
 - 国土交通省航空局 サーキュラー No.5-005「GPSを計器飛行方式に使用する運航の実施基準」
+- 国土交通省航空局「AIP Japan」ENR 4.2 特別航法施設（2026年12月24日版で確認）
 - 国土交通省「[CARATS（将来の航空交通システムに関する研究会）](https://www.mlit.go.jp/koku/carats/)」全飛行フェーズでの衛星航法サービスの提供（EN-7）RAIM予測最適化、GNSS性能監視
 - U.S. Coast Guard Navigation Center「[NANU Abbreviations and Descriptions](https://navcen.uscg.gov/nanu-abbreviations-and-descriptions)」

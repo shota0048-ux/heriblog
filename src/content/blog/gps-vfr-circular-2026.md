@@ -2,7 +2,7 @@
 title: 'VFRでGPSを使う基準——「補助的に使用し」と、貼らなければならない標識'
 description: '有視界飛行方式でGPSを使う際の基準は、サーキュラー5-006として存在します。全4ページの短い通達ですが、目的の一文に「補助的に使用し」と書かれ、最後の章では「本GPS装置は有視界飛行方式での使用に限る」という標識の貼付を義務づけています。位置算定誤差0.124NM、地上24時間試験、飛行規程の限界事項まで、条文に沿って整理します。'
 pubDate: '2026-08-16'
-updatedDate: '2026-08-19'
+updatedDate: '2026-12-24'
 category: '基礎知識'
 tags: ['航空安全', '法規']
 heroImage: '../../assets/posts/gps-vfr-circular-hero.jpg'
@@ -12,7 +12,7 @@ heroImage: '../../assets/posts/gps-vfr-circular-hero.jpg'
 
 > **GPS装置に依存せず**、有視界気象状態を維持して早期に引き返す判断をするよう機会あるごとに周知することが重要
 
-では、<strong>VFRでGPSを使うことについて、国はどういう基準を置いているのか。</strong>調べてみると、その答えは**わずか3ページの通達**に、驚くほど明確な形で書かれていました。
+では、<strong>VFRでGPSを使うことについて、国はどういう基準を置いているのか。</strong>調べてみると、その答えは**わずか4ページの通達**に、驚くほど明確な形で書かれていました。
 
 ## まず、VFR用とIFR用は別の通達
 
@@ -20,8 +20,8 @@ heroImage: '../../assets/posts/gps-vfr-circular-hero.jpg'
 
 | | サーキュラー | 件名 | 分量 |
 |---|---|---|---|
-| **VFR用** | **5-006** | GPSを**有視界飛行方式**に使用する運航の実施基準 | **3ページ** |
-| IFR用 | 5-005 | GPSを**計器飛行方式**に使用する運航の実施基準 | 9ページ・11章 |
+| **VFR用** | **5-006** | GPSを**有視界飛行方式**に使用する運航の実施基準 | **4ページ** |
+| IFR用 | 5-005 | GPSを**計器飛行方式**に使用する運航の実施基準 | 10ページ・11章 |
 
 同じGPSでも、**まったく別の通達で規律されています**。今回はVFR用（5-006）を読みます。
 
@@ -203,7 +203,7 @@ VFR用のGPSに対して、国は**性能を要求していないわけではあ
 **出典**
 
 - 国土交通省航空局 サーキュラー No.5-006「GPSを有視界飛行方式に使用する運航の実施基準」（平成9年12月5日制定、**令和4年4月1日一部改正**／国空航第3099号・国空機第1186号）※現行条文は航空安全情報管理・提供システム（ASIMS）のサーキュラー情報管理に収録 [https://asims.cab.mlit.go.jp/fsdb/a_circular.nsf/bc2af3923a3cb575492574fd002dd5df/60d7389338c275f6492578c400432aba/$FILE/5-006.pdf](https://asims.cab.mlit.go.jp/fsdb/a_circular.nsf/bc2af3923a3cb575492574fd002dd5df/60d7389338c275f6492578c400432aba/$FILE/5-006.pdf)
-- 国土交通省航空局 サーキュラー No.5-005「GPSを計器飛行方式に使用する運航の実施基準」（**令和7年3月13日最終改正**／国空安政第2879号） [https://asims.cab.mlit.go.jp/fsdb/a_circular.nsf/bc2af3923a3cb575492574fd002dd5df/7f822a92532d0ee5492578c400431cc6/$FILE/5-005.pdf](https://asims.cab.mlit.go.jp/fsdb/a_circular.nsf/bc2af3923a3cb575492574fd002dd5df/7f822a92532d0ee5492578c400431cc6/$FILE/5-005.pdf)
+- 国土交通省航空局 サーキュラー No.5-005「GPSを計器飛行方式に使用する運航の実施基準」（**令和7年3月13日最終改正**／国空安政第2879号） [国土交通省の公開PDF](https://safetyp.cab.mlit.go.jp/wp-content/uploads/2025/03/GPS%E3%82%92%E8%A8%88%E5%99%A8%E9%A3%9B%E8%A1%8C%E6%96%B9%E5%BC%8F%E3%81%AB%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E9%81%8B%E8%88%AA%E3%81%AE%E5%AE%9F%E6%96%BD%E5%9F%BA%E6%BA%96%EF%BC%88%E4%BB%A4%E5%92%8C7%E5%B9%B43%E6%9C%8813%E6%97%A5%E3%80%80%E5%9B%BD%E7%A9%BA%E5%AE%89%E6%94%BF%E7%AC%AC2879%E5%8F%B7%E3%80%80%E4%B8%80%E9%83%A8%E6%94%B9%E6%AD%A3%EF%BC%89.pdf)
 - FAA "Dynamic Regulatory System (DRS)"（TSO本文・TSOA等の情報基盤） [https://drs.faa.gov/](https://drs.faa.gov/)
 - FAA "Technical Standard Orders (TSO)"（TSOAは設計・製造の承認であり装備の承認ではない旨） [https://www.faa.gov/aircraft/air_cert/design_approvals/tso](https://www.faa.gov/aircraft/air_cert/design_approvals/tso)
 - 国土交通省「航空機及び装備品等に対する証明制度」 [https://www.mlit.go.jp/koku/15_bf_000070.html](https://www.mlit.go.jp/koku/15_bf_000070.html)
