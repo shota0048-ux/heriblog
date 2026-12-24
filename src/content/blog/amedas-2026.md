@@ -272,7 +272,7 @@ heroImage: '../../assets/posts/amedas-hero.jpg'
 
 ### 関連記事
 
-- [高解像度降水ナウキャストの「中身」を知る——250m解像度で1時間先まで降水を予測する仕組み](/blog/highres-nowcast-2026/)
+- [高解像度降水ナウキャストの「中身」を知る——250m解像度で30分先まで降水を予測する仕組み](/blog/highres-nowcast-2026/)
 - [「春の小さな嵐」を知っておく——上空寒気と寒冷渦が引き起こす雷・強風・突風](/blog/spring-cold-vortex-2026/)
 - [Windyの「Forecast Model」を使い分けよう](/blog/windy-forecast-models-2026/)
 - [着氷（アイシング）の基礎——学生のうちに押さえておきたい仕組みと対処](/blog/icing-basics-2026/)

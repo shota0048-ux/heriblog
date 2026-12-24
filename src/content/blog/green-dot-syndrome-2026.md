@@ -2,10 +2,13 @@
 title: '「グリーン・ドット症候群」——緑の点だけ見て飛んではいけない理由（FAA Safety Team／USHST）'
 description: 'FAA Safety Team とUSHST（米国ヘリコプター安全チーム）が警告する「グリーン・ドット症候群（Green Dot Syndrome）」。出発地と目的地が緑（VFR）だからといって安心して飛行を始めると、見落とされがちな低層雲・視程悪化が待ち構えていることがあります。METARの色分けの本当の意味と、その落とし穴を整理しました。'
 pubDate: '2026-05-08'
+updatedDate: '2026-12-24'
 category: '資格・訓練'
 tags: ['気象']
 heroImage: '../../assets/posts/green-dot-hero.jpg'
 ---
+
+> <strong>〔訂正・2026年12月24日〕</strong>日本の部分の説明を直しました。公開時は「SCT・FEW は REMARK に記載されることがある」と書いていましたが、<strong>FEW・SCT は METAR の本文に、雲底の高さと一緒に書かれます</strong>。REMARK（国内記事）に入るのは、雲の量・形・高さを組み合わせた情報です。
 
 > ヘッダー画像：地上約700ftの低いstratus雲層（米国バージニア州、2020年5月18日）。撮影：Famartin（[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2020-05-18_09_13_58_Stratus_clouds_with_bases_that_are_about_700_feet_above_ground_level_over_the_KLWX_WSR-88D_NEXRAD_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg)）／ライセンス：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ／本記事への掲載にあたり画像のリサイズを行いました。
 
@@ -13,7 +16,7 @@ heroImage: '../../assets/posts/green-dot-hero.jpg'
 
 そんな判断、本当に大丈夫でしょうか。
 
-FAA Safety Team とUSHST（United States Helicopter Safety Team）は、ヘリ救急医療のパイロットでありFA指定試験官の **Matt Johnson 氏**による安全啓発動画で、<strong>「グリーン・ドット症候群（Green Dot Syndrome）」</strong>という落とし穴を取り上げています。本記事では、その内容を日本語で整理しました。
+FAA Safety Team とUSHST（United States Helicopter Safety Team）は、ヘリ救急医療のパイロットでありFAA指定試験官の **Matt Johnson 氏**による安全啓発動画で、<strong>「グリーン・ドット症候群（Green Dot Syndrome）」</strong>という落とし穴を取り上げています。本記事では、その内容を日本語で整理しました。
 
 ---
 
@@ -84,7 +87,7 @@ FAA Safety Team とUSHST（United States Helicopter Safety Team）は、ヘリ�
 
 ## ⑤ 加えて、注意すべき4つの観点
 
-Matt Johnson 氏が動画で強調している、**メアー（METAR）以外も見るべきポイント**：
+Matt Johnson 氏が動画で強調している、**METARの色だけで決めないためのポイント**：
 
 ### 1. METARは**狭い範囲**しかサンプリングしない
 
@@ -111,8 +114,8 @@ METAR・TAF・衛星画像・レーダー・予想天気図——これらを統
 
 色分けシンボル自体は米国のシステムですが、<strong>METARの記法・シーリング判定の原則は世界共通（ICAO標準）</strong>です。
 
-- 日本の AIS Japan、気象庁、JCAB の気象解析でも、**シーリングは BKN/OVC のみで判定**
-- **SCT・FEW は「視程の妨げになる雲」としてREMARKに記載されることはあっても、シーリング数値には含まれない**
+- 日本でも、**シーリング（雲高）は、空の半分を超えて覆う雲（BKN・OVC）の雲底で決まる**
+- **SCT・FEW は METAR の本文に雲底の高さと一緒に書かれるが、シーリングには数えない**
 
 つまり、**「グリーン・ドット症候群」と本質的に同じ落とし穴は、日本の運航にも存在**します。
 
@@ -179,7 +182,7 @@ METARの本文を、毎日**自分で解釈する練習**をしましょう。
 
 ---
 
-*出典：Matt Johnson, Helicopter Air Ambulance Pilot / FAA Designated Pilot Examiner, "Green Dot Syndrome" 啓発動画（FAA Safety Team and United States Helicopter Safety Team 制作）。*
+*出典：Matt Johnson, Helicopter Air Ambulance Pilot / FAA Designated Pilot Examiner, "Green Dot Syndrome" 啓発動画（FAA Safety Team and United States Helicopter Safety Team 制作）、FAA「[Vertically Speaking: Beware of the Green Dot Syndrome](https://www.faa.gov/blog/clearedfortakeoff/vertically-speaking-beware-green-dot-syndrome)」（2026年12月24日確認）。*
 
 ---
 
