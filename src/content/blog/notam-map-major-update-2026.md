@@ -2,9 +2,12 @@
 title: 'NOTAM Map Japan 大型アップデート（AIC一覧・UI改善・ドローン情報365件など）'
 description: '公開した NOTAM Map Japan に多数の機能改善を実施しました。AIC日本語一覧、日付ピッカー、空港アイコン刷新、フィルタ UI 改善など。'
 pubDate: '2026-06-02'
+updatedDate: '2026-12-24'
 category: 'そのほか'
 heroImage: '../../assets/posts/notam-map-major-update-hero.jpg'
 ---
+
+> この記事は2026年6月のアップデートの記録です。いまの機能は[NOTAM地図サービスの紹介記事](/blog/notam-map-service-2026/)にまとめています（2026年12月24日追記）。
 
 先日公開した [NOTAM Map Japan](https://notam.heli-coblog.com/) に多数の機能改善を実施しました。公開後の運用とフィードバックを反映しています。
 

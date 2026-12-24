@@ -3,9 +3,12 @@ title: 'クマは山にいるもの——「入っているのは人間」の自
 category: 'そのほか'
 description: '登山者がクマに襲われる事案が続く。クマの領域に踏み込んでいるのは人間の方だ、という自覚は要る。ただ日本の今の危機は「人が奥山に入って出会う」海外型とは質が違い、クマが里へ下りてくる。海外との比較と、山に入る人間ができること、そして万一の山岳救助ヘリまで、現役ヘリパイロットの視点で考える。'
 pubDate: '2026-07-05'
+updatedDate: '2026-12-24'
 heroImage: '../../assets/posts/bear-hikers-abroad-hero.jpg'
 tags: ['山の安全']
 ---
+
+> <strong>〔訂正・2026年12月24日〕</strong>クマの推定頭数を「2012年の約1.5万頭から約5.8万頭へ激増」と書いていましたが、裏づけになる公的な資料を確認できなかったため、政府が公表している推計に差し替えました。被害者数の書き方も、死亡13人を含む238人に直しています。
 
 登山中にクマに襲われた——こういう事案が報じられるたび、正直、どうしたものかと考え込んでしまう。クマは本来、山にいるものだ。**その領域に踏み込んでいるのは、人間の方**である。だから山に入る人には、まずその自覚を持ってほしい。これは大前提として揺るがない。
 
@@ -25,7 +28,8 @@ tags: ['山の安全']
 
 ところが、日本の現在の危機は少し様子が違う。
 
-- 2025年度の被害は**負傷238人・死亡13人と過去最悪**。クマの推定頭数も2012年の約1.5万頭から、2026年初頭で約5.8万頭へと激増している。
+- 2025年度の被害者は**238人（うち死亡13人）で過去最悪**（環境省の速報値）。クマの推定頭数は、ヒグマが約1万2千頭、ツキノワグマが約4万2千頭以上とされ、**増える傾向**にある（政府の2025年10月の資料。調べ方が県や年で違うため、昔の数字との単純な比較はできない）。
+- 2026年度は11月末までで80人（うち死亡6人）。前の年度より少ないが、なくなったわけではない。
 - そして事案の多くが、奥山ではなく**里や市街地の縁**で起きている。**クマの側が人里へ下りてきている**のだ。
 
 なぜか。背景にあるのは、皮肉にも**人間側の変化**だ。
@@ -42,7 +46,7 @@ tags: ['山の安全']
 対応にも、この差が表れている。
 
 - **北米**：**教育と食料管理**が中心。ベアボックス（耐熊性の食料保管庫）、電気柵、ゴミ管理を徹底し、そもそも<strong>「クマに人の食べ物を覚えさせない」予防</strong>に軸足がある。イエローストーンはこれで事故を大きく減らした。
-- **日本**：2025年9月から**市街地近くでの「緊急銃猟」を解禁**。猟友会・警察に加え自衛隊も動員し、吠えるドローンや「ロボット狼（モンスターウルフ）」まで投入。**すでに出てきたクマをどう撃退するか**という、後手のフェーズに入っている。
+- **日本**：2025年9月から**市街地近くでの「緊急銃猟」を解禁**。猟友会・警察に加え自衛隊も支援に入り（銃での駆除は行わない）、吠えるドローンや「ロボット狼（モンスターウルフ）」まで投入。**すでに出てきたクマをどう撃退するか**という、後手のフェーズに入っている。
 
 予防が効くのは餌付け型（里に慣れたクマ）に対してで、日本もいずれそこへ戻さないと、撃退のいたちごっこは終わらない。ただそれには、里山の再生という**何十年もかかる話**が絡む。だから難しい。
 
@@ -88,6 +92,8 @@ tags: ['山の安全']
 
 **出典**
 
+- 環境省「クマ類による人身被害について［速報値］」（2026年12月4日） [https://www.env.go.jp/nature/choju/effort/effort12/injury-qe.pdf](https://www.env.go.jp/nature/choju/effort/effort12/injury-qe.pdf)
+- 内閣官房 クマ被害対策等に関する関係閣僚会議 資料1（推定個体数） [https://www.cas.go.jp/jp/seisaku/kumahigai_taisaku/dai1/shiryo1.pdf](https://www.cas.go.jp/jp/seisaku/kumahigai_taisaku/dai1/shiryo1.pdf)
 - Nippon.com「Understanding and Dealing with Japan's Bear Crisis」 [https://www.nippon.com/en/in-depth/d01186/](https://www.nippon.com/en/in-depth/d01186/)
 - Britannica「Why Have There Been So Many Bear Attacks in Japan in 2025?」 [https://www.britannica.com/science/Why-Have-There-Been-So-Many-Bear-Attacks-in-Japan-in-2025](https://www.britannica.com/science/Why-Have-There-Been-So-Many-Bear-Attacks-in-Japan-in-2025)
 - Wikipedia「List of fatal bear attacks in North America」 [https://en.wikipedia.org/wiki/List_of_fatal_bear_attacks_in_North_America](https://en.wikipedia.org/wiki/List_of_fatal_bear_attacks_in_North_America)
