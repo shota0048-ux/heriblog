@@ -2,6 +2,7 @@
 title: 'ヴァーティゴ——空間識失調はなぜ起きるのか'
 description: '多くの航空事故に関係する空間識失調（ヴァーティゴ）のメカニズムと、パイロットが取るべき対処法を解説します。'
 pubDate: '2026-04-05'
+updatedDate: '2026-12-24'
 category: '航空事故解説'
 heroImage: '../../assets/posts/jiko-kaisetsu-01-hero.jpg'
 ---
@@ -20,7 +21,7 @@ heroImage: '../../assets/posts/jiko-kaisetsu-01-hero.jpg'
 
 ## 事故事例から
 
-1999年のJFKジュニア墜落事故も、空間識失調が原因の一つとされている。夜間の洋上飛行という、視覚的手がかりが極めて少ない状況だった。
+1999年のJFKジュニア墜落事故で、NTSB（米国家運輸安全委員会）は推定原因を「夜間、水面上を降下中に、空間識失調によって機体のコントロールを維持できなかったこと」としている。もやと暗い夜が要因に挙げられた。視覚的手がかりが極めて少ない状況だった。
 
 パイロットにとってヴァーティゴは「他人事」ではない。誰でも陥りうるからこそ、対処法を身につけておくことが命を守る。
 
@@ -33,6 +34,8 @@ heroImage: '../../assets/posts/jiko-kaisetsu-01-hero.jpg'
 - [現役パイロットが教える、国内ヘリコプター訓練のリアル](/blog/helicopter-training-japan-2026/)
 
 ---
+
+**出典**：[NTSB 最終報告 NYC99MA178](https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/46975/pdf)
 
 **画像出典**：Wikimedia Commons "IFR on top" by Original uploader was User:JGHowes at en.wikipedia
 

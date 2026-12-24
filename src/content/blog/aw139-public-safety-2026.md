@@ -2,10 +2,13 @@
 title: 'AW139はなぜ公共安全機関に選ばれるのか——山岳での「ダウンウォッシュと高高度」のバランスを数字で確かめる'
 description: '米国の警察・消防でAW139の採用が続いています。カタログ性能だけでなく、現場では「山岳の中型機として使いやすい」という評判をよく聞く機体です。降下員へのダウンウォッシュと高高度ホバリング性能の両立を、円板荷重という数字で検証してみると、少し意外な結果が出ました。'
 pubDate: '2026-08-02'
+updatedDate: '2026-12-24'
 category: '機体解説'
 tags: ['航空安全', '山の安全']
 heroImage: '../../assets/posts/aw139-public-safety-hero.jpg'
 ---
+
+> <strong>〔訂正・2026年12月24日〕</strong>「日本でのAW139」の機数を、出典を示せる数字に直しました。
 
 Vertical Magazine が、米国の公共安全機関でレオナルドAW139の採用が広がっている、という特集を掲載していた。読んでいて、なるほどと思う一方で、**カタログの数字には出てこない評判**のほうを書いておきたくなった。
 
@@ -83,7 +86,7 @@ AW139の円板面積149.6m²で計算し直すと、こうなる。
 
 ## 日本でのAW139
 
-日本国内でもAW139は**60機以上**が使われている。最大の運用者は**海上保安庁**で、2008年以降に24機が納入され、現在18機ほどが各航空基地に配備されている。消防・警察・報道でも導入が進み、<strong>東京消防庁の「ちどり」</strong>もAW139だ。山岳輸送で知られる東邦航空も運航機種に加えている。
+日本国内でもAW139は多く使われている。[2023年3月の報道](https://ainonline.com/aviation-news/business-aviation/2023-03-16/mitsui-bussan-orders-six-more-leonardo-aw139s)によると、発注分を含めて国内で**70機近く**になり、最大の運用者は**海上保安庁の21機**（発注分を含む）だ。消防・警察・報道でも導入が進み、<strong>東京消防庁の「ちどり」</strong>もAW139だ。山岳輸送で知られる東邦航空も運航機種に加えている。
 
 米国の公共安全機関で採用が続いているという今回の話は、日本の読者にとっても**遠い国の機種選定の話ではない**。同じ機体が、同じような任務で、すでにこの国の空を飛んでいる。
 
@@ -95,7 +98,7 @@ AW139の円板面積149.6m²で計算し直すと、こうなる。
 - しかし円板荷重を決めるのは**実際の重量**。AW139は**6,000kgで40.1、5,236kgで35.0**——**412のMTOWと同じ吹き下ろし**まで落とせる。
 - 実感の正体は「**円板荷重が低いこと**」ではなく「**円板荷重を低く保ったまま、高いところでホバリングできるパワーがあること**」。出力に余裕がない機体は、**軽く飛ぶという選択肢自体を持てない**。
 - ただし実際のホバリング性能は**飛行規程のHOGEチャートで確認する**しかなく、円板荷重は傾向を掴む一次近似にすぎない。
-- 日本でも**60機以上**が稼働。**海上保安庁が18機**、東京消防庁「ちどり」など。
+- 日本でも発注分を含めて**70機近く**（2023年3月の報道）。**海上保安庁が21機**、東京消防庁「ちどり」など。
 
 ### 関連記事
 
@@ -114,6 +117,7 @@ AW139の円板面積149.6m²で計算し直すと、こうなる。
 - Vertical Magazine "Heavy duty: Why public safety agencies are choosing the Leonardo AW139" [https://verticalmag.com/features/heavy-duty-why-public-safety-agencies-are-choosing-the-leonardo-aw139/](https://verticalmag.com/features/heavy-duty-why-public-safety-agencies-are-choosing-the-leonardo-aw139/)
 - Leonardo AW139 諸元（ローター直径13.80m、最大離陸重量6,800kg、最大速度165kt、航続540nm）
 - Bell 412EPI / Leonardo AW169 / Airbus H145（BK117 D-3）各社公表諸元
+- AIN "Mitsui Bussan Orders Six More Leonardo AW139s"（2023年3月16日） [https://ainonline.com/aviation-news/business-aviation/2023-03-16/mitsui-bussan-orders-six-more-leonardo-aw139s](https://ainonline.com/aviation-news/business-aviation/2023-03-16/mitsui-bussan-orders-six-more-leonardo-aw139s)
 - 東京消防庁「ちどり（東消ヘリ1）AW139」 [https://www.tfd.metro.tokyo.lg.jp/ts/soubi/heri/heli-chidori.html](https://www.tfd.metro.tokyo.lg.jp/ts/soubi/heri/heli-chidori.html)
 
 **画像出典**：Wikimedia Commons "MSP Trooper 3 AW139 N382MD" by Acroterion（CC BY-SA 4.0）。メリーランド州警察のAW139。

@@ -2,9 +2,12 @@
 title: '羽田D滑走路の破損、委員会の議事概要が公開——「結局わからない」をどう読むか'
 description: '羽田D滑走路のゴムジョイント破損とタイヤバースト事案をめぐる検討委員会の議事概要が公開されました。結論から言えば「現時点で原因は特定に至らず」。ただし「わからないから放置」ではなく、点検方法の見直しや予防保全を進める段階です。続報として、何が議論され、何が課題かを整理します。'
 pubDate: '2026-06-24'
+updatedDate: '2026-12-24'
 category: '航空事故解説'
 heroImage: '../../assets/posts/haneda-runway-committee-hero.jpg'
 ---
+
+> <strong>〔続報・2026年12月24日〕</strong>検討委員会が2026年11月24日付で[最終とりまとめ](https://www.mlit.go.jp/koku/content/002047471.pdf)を出しました。タイヤバーストとゴムジョイントの破損は「関連している可能性は否定できない」ものの、<strong>どちらが先に起きたかも含めて、因果関係は特定できなかった</strong>という結論です。材料調査では、表層ゴムの硬化・脆化と、内部の鋼製部材の腐食・ゴムとの剥離が、事案の前から進んでいたことが確認されました。一方、解析ではめくれ上がりが再現されず、鋼製部材を大きく変形させた作用も特定できていません。ゴムジョイントは、樹脂系補修材とシーリング材を組み合わせた構造へ、タイヤが通る範囲から優先して交換されます。以下は2026年6月時点の記事です。
 
 ## 「結局わからない」——率直に言えば、その通り
 
@@ -58,7 +61,7 @@ heroImage: '../../assets/posts/haneda-runway-committee-hero.jpg'
 | 項目 | 内容 |
 |---|---|
 | 公開 | 羽田D滑走路 破損・タイヤバースト事案 検討委員会の議事概要（2026年6月） |
-| 原因 | **現時点で特定に至らず**。破損とタイヤバーストの因果関係の立証は困難 |
+| 原因 | **2026年6月時点で特定に至らず**。11月の最終とりまとめでも、破損とタイヤバーストの因果関係は特定できなかった |
 | 方針 | 予断なく客観データ（走行位置・載荷頻度等）を収集・検証 |
 | 点検 | **目視以外の点検方法**を含め見直しを検討 |
 | 補修後 | 鋼製部材撤去による構造変化を継続監視 |
@@ -68,7 +71,7 @@ heroImage: '../../assets/posts/haneda-runway-committee-hero.jpg'
 
 ---
 
-*本記事の事実関係は、sky-budget「国交省、羽田D滑走路の破損およびタイヤバースト事案に関する委員会の議事概要を公開」（[2026年6月23日](https://sky-budget.com/2026/06/23/summary-of-proceedings-of-the-committee-regarding-damage-to-haneda-runway-d-and-tire-burst-incidents/)）が伝える国土交通省の委員会議事概要に基づきます。後半の見解は筆者（現役ヘリコプターパイロット）個人のものです。*
+*本記事の事実関係は、sky-budget「国交省、羽田D滑走路の破損およびタイヤバースト事案に関する委員会の議事概要を公開」（[2026年6月23日](https://sky-budget.com/2026/06/23/summary-of-proceedings-of-the-committee-regarding-damage-to-haneda-runway-d-and-tire-burst-incidents/)）が伝える国土交通省の委員会議事概要に基づきます。続報は、国土交通省「[羽田空港D滑走路破損事案対策検討委員会 最終とりまとめ](https://www.mlit.go.jp/koku/content/002047471.pdf)」（令和8年11月24日）によります。後半の見解は筆者（現役ヘリコプターパイロット）個人のものです。*
 
 *ヒーロー画像：「Haneda Airport D-Runway（海上から見たD滑走路）」 by AMANO Jun-ichi / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haneda_Airport_D-Runway_seen_from_sea_surface.jpg) / [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)（本記事への掲載にあたりリサイズを行いました）*
 
