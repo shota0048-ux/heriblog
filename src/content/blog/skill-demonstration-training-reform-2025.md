@@ -108,5 +108,5 @@ heroImage: '../../assets/posts/skill-demonstration-training-hero.jpg'
 
 ### 関連記事
 
-- [航空法施行規則151条改正——救急用具の点検期間がマニュアル準拠に変わる](/blog/emergency-equipment-inspection-reform-2026/)
+- [救急用具の点検は何日ごと？——航空法施行規則151条の改正と、いまのルール](/blog/emergency-equipment-inspection-reform-2026/)
 - [上空150m以上での携帯電話利用が解禁——総務省の規制改正とヘリコプターへの意味](/blog/lte-altitude-reform-2022/)
