@@ -236,7 +236,7 @@ heroImage: '../../assets/posts/kikikuru-hero.jpg'
 
 - [「レベル５特別警報」は、避難するための情報ではない——レベル４との決定的な違い](/blog/alert-level5-2026/)
 - [9日で、ひと月分が降った——2026年9月の大雨は「例年通り」だったのか](/blog/heavy-rain-september-2026/)
-- [XRAIN（Xバンド気象レーダー）とは——250m・1分で「局所的な雨」を捉える防災の目](/blog/xrain-radar-2026/)
+- [XRAIN（エックスレイン）とは——250m・1分で「局所的な雨」を捉える防災の目](/blog/xrain-radar-2026/)
 - [東京でいちばん雨が多いのは9月と10月——秋雨前線の季節の飛び方](/blog/akisame-front-2026/)
 
 ---

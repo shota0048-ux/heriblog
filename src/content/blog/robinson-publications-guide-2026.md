@@ -2,6 +2,7 @@
 title: 'ロビンソンの「Publications」ページが便利すぎる——POHもSafety Noticeも全部ここに（無料）'
 description: 'R22・R44・R66のオーナーやパイロットなら必ずブックマークしておきたいのが、Robinson Helicopter公式の「Publications」ページ。POH、整備マニュアル、Safety Notice、Service Bulletin/Letterまで、最新版が無料で手に入ります。何が置いてあって、どう使うのか——現役ヘリパイロット視点で紹介します。'
 pubDate: '2026-06-09'
+updatedDate: '2026-12-24'
 category: '基礎知識'
 heroImage: '../../assets/posts/robinson-publications-hero.jpg'
 ---
@@ -29,7 +30,7 @@ R22・R44・R66は、世界でもっとも数の多い小型ヘリコプター�
 
 さらに、機種横断の**共通カテゴリ**も充実している。
 
-- **Safety Notices（SN）**：安全に関する通知。現行で11件ほど（SN-21〜SN-44）。後述するが、これは“読み物”として価値が高い
+- **Safety Notices（SN）**：安全に関する通知。番号はSN-44まで（途中に削除された番号もある）。2022年以降も改訂が続いていて、2025年7月にはSN-11・SN-32・SN-41が改訂された。後述するが、これは“読み物”として価値が高い
 - **Safety Alerts**：腐食、ガバナー監視、油圧操縦など個別の注意喚起
 - **Current Status ページ**：各資料の**最新版発行日の一覧**。版管理の要
 - **Operational Suitability Data（OSD）**：EASA版・UK CAA版のFlight Crew DataやMMEL

@@ -2,11 +2,13 @@
 title: 'RAIMとは何か——衛星の異常が直るまで最大2時間、その空白を埋める仕組み'
 description: 'GPS航法の話に必ず出てくるRAIM（Receiver Autonomous Integrity Monitoring＝受信機による完全性の自律的監視）。位置の「精度」ではなく「完全性」を見張る機能で、5個の衛星（または4個＋気圧高度）が要ります。なぜ受信機が自分で監視しなければならないのか、FDEとの違い、警報が出たら何をするのか、そしてスプーフィングには半分しか効かないという限界まで整理します。'
 pubDate: '2026-08-22'
-updatedDate: '2026-08-22'
+updatedDate: '2026-12-24'
 category: '基礎知識'
 tags: ['IFR', '航空安全', '法規']
 heroImage: '../../assets/posts/raim-basics-hero.jpg'
 ---
+
+> <strong>〔訂正・2026年12月24日〕</strong>洋上とLPVの要求の差を「5桁近く」としていましたが、計算の誤りでした。正しくは約200〜500倍です。
 
 [サーキュラー5-005](/blog/gps-ifr-circular-2026/)、[AC 20-138D](/blog/ac20-138-2026/)、[RNAV航行の許可](/blog/rnav-approval-2026/)と読んできて、**どの文書にも必ず出てくる言葉**がありました。
 
@@ -291,7 +293,7 @@ Garminのマニュアルも、はっきり書いています。
 
 > Equipment manufacturers may choose to provide further robustness for **oceanic and remote area operations** by including **barometric aiding in their FDE algorithms**.
 
-<strong>洋上・遠隔でのFDEアルゴリズムの頑健性の話</strong>——つまり**ABAS（RAIM/FDE）モード**であって、**SBASの垂直誘導とは別のモード**です。そもそも洋上のRNP 4／RNP 10が守る幅は**4NM／10NM**。LPVの35mとは、要求が5桁近く違います。
+<strong>洋上・遠隔でのFDEアルゴリズムの頑健性の話</strong>——つまり**ABAS（RAIM/FDE）モード**であって、**SBASの垂直誘導とは別のモード**です。そもそも洋上のRNP 4／RNP 10が守る幅は**4NM／10NM**。LPVの35mと比べると、約200〜500倍の幅です。
 
 ### 実務では、衛星を数える場面がない
 

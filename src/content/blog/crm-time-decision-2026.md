@@ -132,6 +132,6 @@ RPD の弱点ははっきりしています。**最初に想起したパター�
 - Klein, G. A., Calderwood, R., & Clinton-Cirocco, A. (1986). "Rapid Decision Making on the Fire Ground." *Proceedings of the Human Factors Society Annual Meeting*（現場指揮官26名・156判断ポイントの分析。2010年に postscript 付きで再掲） [https://journals.sagepub.com/doi/10.1177/154193128603000616](https://journals.sagepub.com/doi/10.1177/154193128603000616)
 - Hörmann, H.-J. "FOR-DEC: A prescriptive model for aeronautical decision making"（DLR／ドイツ航空宇宙センターで開発）
 - Klein, G. *Sources of Power: How People Make Decisions*（RPDモデルとメンタル・シミュレーション）
-- NTSB, Aircraft Accident Report: United Airlines, Inc., Douglas DC-8-54, N8082U, Portland, Oregon, December 28, 1978（NTSB-AAR-79-7）
+- NTSB, Aircraft Accident Report: United Airlines, Inc., McDonnell-Douglas DC-8-61, N8082U, Portland, Oregon, December 28, 1978（NTSB-AAR-79-7）
 
 **画像出典**：Wikimedia Commons "Valkyrie medevac mountain hoist rescue"（U.S. Army photo by Sgt. 1st Class Eric Pahon／Public domain）。イメージ画像（山岳でのホイスト救助）。

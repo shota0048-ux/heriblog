@@ -225,7 +225,7 @@ heroImage: '../../assets/posts/alert-level5-hero.jpg'
 - [キキクルの「赤」と「紫」は、同じ基準を見ている——違うのは何時間先を見ているかだけ](/blog/kikikuru-2026/)
 - [9日で、ひと月分が降った——2026年9月の大雨は「例年通り」だったのか](/blog/heavy-rain-september-2026/)
 - [東京でいちばん雨が多いのは9月と10月——秋雨前線の季節の飛び方](/blog/akisame-front-2026/)
-- [XRAIN（Xバンド気象レーダー）とは——250m・1分で「局所的な雨」を捉える防災の目](/blog/xrain-radar-2026/)
+- [XRAIN（エックスレイン）とは——250m・1分で「局所的な雨」を捉える防災の目](/blog/xrain-radar-2026/)
 - [下層悪天予想図とは——SFC〜FL150を網羅する小型機・ヘリ運航者の必須資料](/blog/lowlevel-sigwx-2026/)
 
 ---

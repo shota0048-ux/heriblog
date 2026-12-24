@@ -2,13 +2,16 @@
 title: '「なんか変」を言える現場は強い——雑談が航空整備の安全を支えるという話'
 description: 'パイロットが何気なく漏らす「そういえば…」の一言が、重大な不具合の入口になることがある。Vertical Mag掲載のベテラン整備士の寄稿を入口に、パイロットと整備士の“雑談”がなぜ安全に効くのか、そして「違和感は外れてもいい、まず口に出せる文化」をどう育てるかを、現役ヘリパイロットの視点で考える。'
 pubDate: '2026-07-04'
+updatedDate: '2026-12-24'
 category: '基礎知識'
 heroImage: '../../assets/posts/informal-talk-maintenance-safety-hero.jpg'
 ---
 
+> <strong>〔訂正・2026年12月24日〕</strong>元記事を読み直し、具体例の経緯を原文に合わせました。最初の話は「大雨のときに時々、水が少し垂れる」というもので、<strong>風防からの水漏れだと分かったのは後の点検</strong>です。出典の題名と筆者名のつづりも直しました。
+
 飛行機やヘリの安全というと、チェックリスト、点検記録、規程——そういう「かっちりした仕組み」を思い浮かべる。もちろんそれらは土台だ。でも現場で働いていると、**それと同じくらい、時には仕組みの網の目からこぼれた危険を拾うのが、格納庫での何気ない雑談だ**と感じることがある。
 
-Vertical Magに、ベテラン整備士テレンス・D・アイスフェルト氏の寄稿（2026年6月15日）が載っていた。タイトルは「パイロットの声を聞け」。若い整備士に向けて、**パイロットとの非公式な会話にこそ耳を傾けろ**と説く内容だ。読んでいて、これは整備士だけでなく、パイロットの側も、そして安全文化を考えるすべての人に効く話だと思った。
+Vertical Magに、ベテラン整備士テレンス・D・アイスフェルト氏の寄稿（2026年6月15日）が載っていた。タイトルは「Listen to the pilot（パイロットの話を聞こう）」。若い整備士に向けて、**パイロットとの非公式な会話にこそ耳を傾けろ**と説く内容だ。読んでいて、これは整備士だけでなく、パイロットの側も、そして安全文化を考えるすべての人に効く話だと思った。
 
 ## 「そういえば…」の一言が入口になる
 
@@ -16,9 +19,9 @@ Vertical Magに、ベテラン整備士テレンス・D・アイスフェルト�
 
 多くの場合、それは点検記録に書くほどでもない、本人も確信のない些細な引っかかりだ。だが、その「書くほどでもない違和感」こそ、公式なルートからは上がってこない。**雑談の中でしか出てこない情報**なのだ。
 
-記事の具体例が分かりやすい。ある整備士が、経験豊富なパイロットから「大雨のとき、ウィンドシールドから少しだけ水が漏れる」という話を聞いた。単体では小さな話だ。ところが後日、別のパイロットが「巡航中、コックピットで大きな風切り音がする」と言う。この二つが結びついたとき、実は **ウィンドシールドの上端が機体から剥離しかけていた** という重大な不具合が見つかった。
+記事の具体例が分かりやすい。筆者は、同じ機体に何百時間も乗っているパイロットから「大雨の中を通ると、時々ちょっと水が垂れる」という話を聞いた。小さな話なので、漏れていそうな場所を点検し、シーラントを足して終わった。その後、機体を引き継いだ別のパイロットに同じことを尋ねると、「そういえば、巡航中にコックピットの風の音が大きかった気がする」と言う。この二つを手がかりに重整備で詳しく調べたところ、**ウィンドシールドの上端が機体から剥がれていた**。水漏れも音も、原因はそこだった。
 
-一つひとつは「気のせいかも」レベルの違和感。それが二人分つながって、初めて危険の輪郭が見えた。**もし二人とも「わざわざ言うほどでもない」と黙っていたら**、その剥離は次にどこまで進んだ状態で発見されただろうか。
+一つひとつは「気のせいかも」レベルの違和感。それが二人分つながって、初めて危険の輪郭が見えた。**もし二人とも「わざわざ言うほどでもない」と黙っていたら**、剥がれはいつ見つかっただろうか。
 
 ## なぜ雑談でしか出てこないのか
 
@@ -88,6 +91,6 @@ Vertical Magに、ベテラン整備士テレンス・D・アイスフェルト�
 
 **出典**
 
-- Terrence D. Eisfelt「Listen, pilot: How informal conversations help aircraft maintenance safety」Vertical Mag（2026年6月15日） [https://verticalmag.com/opinions/listen-pilot-how-informal-conversations-help-aircraft-maintenance-safety/](https://verticalmag.com/opinions/listen-pilot-how-informal-conversations-help-aircraft-maintenance-safety/)
+- Terrence D. Eissfeldt「Listen to the pilot: How informal conversations can help with aircraft maintenance and safety」Vertical Mag（2026年6月15日） [https://verticalmag.com/opinions/listen-pilot-how-informal-conversations-help-aircraft-maintenance-safety/](https://verticalmag.com/opinions/listen-pilot-how-informal-conversations-help-aircraft-maintenance-safety/)
 
 **画像出典**：Wikimedia Commons "U.S. Navy Aviation Structural Mechanic 3rd Class Chris Davies ... performs maintenance on an MH-60R Seahawk helicopter" by MCSN Blagoj B. Petkovski（パブリックドメイン）

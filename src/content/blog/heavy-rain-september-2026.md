@@ -212,7 +212,7 @@ heroImage: '../../assets/posts/heavy-rain-sept2026-hero.jpg'
 
 - [東京でいちばん雨が多いのは9月と10月——秋雨前線の季節の飛び方](/blog/akisame-front-2026/)
 - [「レベル５特別警報」は、避難するための情報ではない——レベル４との決定的な違い](/blog/alert-level5-2026/)
-- [XRAIN（Xバンド気象レーダー）とは——250m・1分で「局所的な雨」を捉える防災の目](/blog/xrain-radar-2026/)
+- [XRAIN（エックスレイン）とは——250m・1分で「局所的な雨」を捉える防災の目](/blog/xrain-radar-2026/)
 - [下層悪天予想図とは——SFC〜FL150を網羅する小型機・ヘリ運航者の必須資料](/blog/lowlevel-sigwx-2026/)
 - [SCW（SUPERC WEATHER）の使い方——プロが使う天気予報ビジュアライザを徹底解説](/blog/scw-weather-2026/)
 
