@@ -93,5 +93,5 @@ R88では以下を組み合わせて対策する。
 
 ### 関連記事
 
-- [航空法施行規則151条改正——救急用具の点検期間がマニュアル準拠に変わる](/blog/emergency-equipment-inspection-reform-2026/)
+- [救急用具の点検は何日ごと？——航空法施行規則151条の改正と、いまのルール](/blog/emergency-equipment-inspection-reform-2026/)
 - [ヘリパイロットが毎日使うためにNOTAM地図サービスを作りました（無料・全国対応）](/blog/notam-map-service-2026/)

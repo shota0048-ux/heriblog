@@ -83,5 +83,5 @@ ADTが発信した位置情報は、ICAOが運用する **LADR（Location of an 
 
 ### 関連記事
 
-- [航空法施行規則151条改正——救急用具の点検期間がマニュアル準拠に変わる](/blog/emergency-equipment-inspection-reform-2026/)
+- [救急用具の点検は何日ごと？——航空法施行規則151条の改正と、いまのルール](/blog/emergency-equipment-inspection-reform-2026/)
 - [航空緊急通信の完全ガイド——MAYDAYとPAN-PAN、MAYDAY FUELの違いを整理する（日本版）](/blog/emergency-radio-communication-2026/)
