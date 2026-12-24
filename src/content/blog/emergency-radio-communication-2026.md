@@ -1,16 +1,19 @@
 ---
 title: '航空緊急通信の完全ガイド——MAYDAYとPAN-PAN、MAYDAY FUELの違いを整理する（日本版）'
-description: '遭難通信（MAYDAY）と緊急通信（PAN-PAN）の違い、最初の一言、通報すべき内容、そしてMINIMUM FUEL／MAYDAY FUELの燃料宣言まで。日本の航空法施行規則・管制方式基準・ICAO Annex 10をもとに、航空の緊急通信を網羅的に整理する。'
+description: '遭難通信（MAYDAY）と緊急通信（PAN-PAN）の違い、最初の一言、通報すべき内容、そしてMINIMUM FUEL／MAYDAY FUELの燃料宣言まで。日本の無線局運用規則・管制方式基準・ICAO Annex 10をもとに、航空の緊急通信を網羅的に整理する。'
 pubDate: '2026-06-01'
+updatedDate: '2026-12-24'
 category: '資格・訓練'
 heroImage: '../../assets/posts/emergency-radio-communication-hero.jpg'
 ---
+
+> <strong>〔訂正・2026年12月24日〕</strong>「航空法施行規則176条・169条・150条」と書いていた条文は、正しくは<strong>無線局運用規則</strong>（電波法に基づく総務省令）の条文でした。法令名を直し、あて先の説明を条文に合わせました。通報の内容や信号の使い方に変更はありません。
 
 「片エンジンが止まった。無線で最初に何と言う？」——とっさに答えられるだろうか。`MAYDAY`か、`PAN-PAN`か、それとも`Emergency`か。
 
 緊急時の無線通信は、**最初の一言と用語の選び方**で相手（管制機関）の対応が変わる。本記事では、遭難通信と緊急通信の区別、通報内容、そして近年よく話題になる<strong>燃料に関する宣言（MINIMUM FUEL／MAYDAY FUEL）</strong>までを、日本の制度に沿って網羅的に整理する。
 
-ベースにしたのは、航空管制協会（ATCAJ）とJAPAによる[R/T Meeting資料 Vol.007](https://atcaj.or.jp/wp-content/uploads/2017/07/Radio_Telephony_Meeting_Vol_007.pdf)、航空法施行規則、管制方式基準、ICAO Annex 10だ。
+ベースにしたのは、航空管制協会（ATCAJ）とJAPAによる[R/T Meeting資料 Vol.007](https://atcaj.or.jp/wp-content/uploads/2017/07/Radio_Telephony_Meeting_Vol_007.pdf)、無線局運用規則、管制方式基準、ICAO Annex 10だ。
 
 ---
 
@@ -39,14 +42,13 @@ heroImage: '../../assets/posts/emergency-radio-communication-hero.jpg'
 
 ### 通報の内容
 
-遭難通報には、原則として次を含める。
+遭難通報には、できる限り次を含める（無線局運用規則170条）。
 
 1. 宛先（呼出符号・呼出名称）
 2. 航空機の識別符号
 3. 遭難の種類
 4. 機長のとろうとする措置
 5. 航空機の位置・高度・針路
-6. その他必要な事項
 
 ---
 
@@ -58,11 +60,11 @@ heroImage: '../../assets/posts/emergency-radio-communication-hero.jpg'
 
 なぜなら、**`Emergency`は遭難（Distress）と緊急（Urgency）の両方を含む総称**であり、それ単独では「どちらの状態か」を特定できないからだ。
 
-### 通報の内容（航空法施行規則176条）
+### 通報の内容（無線局運用規則176条）
 
-緊急通報は、緊急信号に続けて次の事項を含めて行う（航空法施行規則176条）。
+緊急通報は、緊急信号に続けてできる限り次の事項を順に送信する（無線局運用規則176条）。
 
-1. 宛先の呼出符号または呼出名称（緊急通報のみで成立しない場合があるため）
+1. 宛先の呼出符号または呼出名称（あて先を特定しない場合を除く）
 2. 緊急状態にある航空機の識別符号
 3. 緊急の事態の種類
 4. 機長のとろうとする措置
@@ -71,7 +73,7 @@ heroImage: '../../assets/posts/emergency-radio-communication-hero.jpg'
 
 ### 誰に宛てるか
 
-「特定の相手方に宛ててはならない」という規定は、**海上移動業務における遭難呼出のみ**に適用されるもの。航空機局の緊急通報は、原則として**現に交信している管制機関など、特定の航空局に宛てて**行うことが規定されている（同169条）。
+「特定の相手方に宛ててはならない」という規定は、**海上移動業務における遭難呼出のみ**に適用されるもの。航空機局の通報は、**現に交信している航空局など、適当と認める航空局に宛てて**行うのが原則だ（同169条。遭難通報の規定で、177条2項により緊急通信にも準用される）。ただし、必要があるときは**あて先を特定しないこともできる**。
 
 ---
 
@@ -127,7 +129,7 @@ MAYDAY MAYDAY MAYDAY （コールサイン） FUEL
 
 ポイントは **(e)** だ。日本では、明らかに緊急状態だと伝われば、形式的な信号を使わなくても**管制官の判断で優先的に取り扱われる**。`Declare Emergency`でも実務上通じてきたのはこのためだ。
 
-ただし注意したいのは、**遭難信号・緊急信号（MAYDAY／PAN-PAN）を使わなければ、航空法施行規則150条の「通信の優先順位」は適用されない**という点。そして海外では事情が違う。
+ただし注意したいのは、**遭難信号・緊急信号（MAYDAY／PAN-PAN）を使わなければ、無線局運用規則150条の「通信の優先順位」は適用されない**という点。そして海外では事情が違う。
 
 ---
 
@@ -228,7 +230,7 @@ ICAO Annex 10 Vol II（5.3.1.2）は、
 
 ---
 
-*出典：[ATCAJ／JAPA R/T Meeting Vol.007（航空管制協会）](https://atcaj.or.jp/wp-content/uploads/2017/07/Radio_Telephony_Meeting_Vol_007.pdf)、航空法施行規則（169条・176条・150条）、管制方式基準、ICAO Annex 10 Vol II、ICAO Annex 6（最終予備燃料）、総務省 電波利用ポータル（航空通信・緊急周波数）、コスパス・サーサット（406MHz ELT）*
+*出典：[ATCAJ／JAPA R/T Meeting Vol.007（航空管制協会）](https://atcaj.or.jp/wp-content/uploads/2017/07/Radio_Telephony_Meeting_Vol_007.pdf)、無線局運用規則（150条・169条・170条・176条・177条）、管制方式基準、ICAO Annex 10 Vol II、ICAO Annex 6（最終予備燃料）、総務省 電波利用ポータル（航空通信・緊急周波数）、コスパス・サーサット（406MHz ELT）*
 
 *ヒーロー画像：「Air Traffic Control Tower @ KIX RJBB」by Hideyuki KAMON / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Air_Traffic_Control_Tower_@_KIX_RJBB_(460269057).jpg) / CC BY-SA 2.0*
 

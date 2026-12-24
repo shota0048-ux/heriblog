@@ -102,5 +102,5 @@ heroImage: '../../assets/posts/firefighting-fixed-wing-japan-hero.jpg'
 ### 関連記事
 
 - [ヘリコプターによる山林火災消火——海外研究から見える「効率的な使い方」](/blog/helicopter-firefighting-2026/)
-- [【令和8年4月1日運用開始】東京消防庁が「林野火災注意報・警報」を新設——多摩地域で火気制限がスタート](/blog/tokyo-forest-fire-2026/)
+- [東京消防庁の「林野火災警報・注意報」とは——毎年1〜5月、多摩地域の山林で火の使用が制限される日](/blog/tokyo-forest-fire-2026/)
 - [災害時の救援航空機——「電話で許可申請」「包括的許可」が認められる仕組み](/blog/disaster-relief-aviation-procedures-2026/)

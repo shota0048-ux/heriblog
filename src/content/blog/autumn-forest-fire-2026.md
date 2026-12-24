@@ -62,7 +62,7 @@ heroImage: '../../assets/posts/autumn-forest-fire-hero.jpg'
 
 - <strong>たき火や枯れ草焼きは、乾燥注意報が出ている日や風の強い日にはやめる</strong>
 - <strong>山に入るときは、たばこやバーナーの火の始末を確実に</strong>
-- <strong>市町村の火入れのルールや、林野火災の注意報・警報を確認する</strong>（東京消防庁は2026年4月から[林野火災注意報・警報](/blog/tokyo-forest-fire-2026/)の運用を始めています）
+- <strong>市町村の火入れのルールや、林野火災の注意報・警報を確認する</strong>（東京消防庁の[林野火災警報・注意報](/blog/tokyo-forest-fire-2026/)は、毎年1月〜5月が対象です）
 
 飛ぶ側としては、山火事の煙は視程を大きく落とします。秋の晴れた日でも、乾燥注意報が出ているときは、ルート上やその風下に煙がないかを気にかけておきたいところです。
 
@@ -80,7 +80,7 @@ heroImage: '../../assets/posts/autumn-forest-fire-hero.jpg'
 - [ヘリコプターによる山林火災消火——海外研究から見える「効率的な使い方」](/blog/helicopter-firefighting-2026/)
 - [夜、火を消しに飛ぶ——「夜間空中消火」はなぜ難しく、なぜ広がり始めたのか](/blog/night-aerial-firefighting-2026/)
 - [ヘリから消火薬剤を撒くのは「新しい話」ではない——昭和の標準、平成の衰退、大船渡後の再検討](/blog/fire-retardant-history-2026/)
-- [東京消防庁が「林野火災注意報・警報」を新設【令和8年4月1日運用開始】](/blog/tokyo-forest-fire-2026/)
+- [東京消防庁の「林野火災警報・注意報」とは——毎年1〜5月、多摩地域の山林で火の使用が制限される日](/blog/tokyo-forest-fire-2026/)
 
 ### 出典
 
