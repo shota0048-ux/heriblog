@@ -2,9 +2,12 @@
 title: '阿蘇・火口のヘリ回収が暗礁に——「一企業の責任」で片づく問題なのか'
 description: '阿蘇中岳火口に墜落した遊覧ヘリの回収が、費用負担をめぐって膠着しています。運航会社は「金銭的に困難」、阿蘇市は「引き上げは会社の役目」。だが火口という特殊環境での大工事は、一民間事業者の手に負える規模なのか。行政が主導して動くべきではないか——現役ヘリパイロットとしての意見をまとめます。'
 pubDate: '2026-06-06'
+updatedDate: '2026-12-24'
 category: '航空事故解説'
 heroImage: '../../assets/posts/aso-heli-salvage-deadlock-hero.jpg'
 ---
+
+> <strong>〔続報・2026年12月24日〕</strong>その後、[熊本県警が主導して回収する計画](/blog/aso-heli-police-recovery-2026/)が決まりましたが、噴火警戒レベルの引き上げで作業は中断し、<strong>機体も搭乗者もまだ収容されていません</strong>（運輸安全委員会の[経過報告](https://jtsb.mlit.go.jp/aircraft/rep-acci/keika20261224-JA10KE.pdf)）。
 
 ## 回収計画は、承認されたのに動いていない
 

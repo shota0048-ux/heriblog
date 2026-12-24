@@ -2,6 +2,7 @@
 title: 'ヘリが湖に墜落、釣り人が救助に走った——ブラジル・サンロケ事故と「回転降下」が示すもの'
 description: '2025年10月、ブラジル・サンロケの釣り堀の湖にヘリコプターが墜落。目的地まで300mで回転しながら降下、ランチに向かっていた兄弟2名は奇跡的に生還。映像から推測される「テールローター系の異常」と、ヘリコプター運航における"回転降下"が意味するものを整理します。'
 pubDate: '2026-05-03'
+updatedDate: '2026-12-24'
 category: '航空事故解説'
 heroImage: '../../assets/posts/sao-roque-helicopter-hero.jpg'
 ---
@@ -155,7 +156,7 @@ heroImage: '../../assets/posts/sao-roque-helicopter-hero.jpg'
 
 - [LTE記事](/blog/lte-tail-rotor-effectiveness-2026/)：壊れていなくても、推力マージンが切れると制御を失う
 - [オーバートルク記事](/blog/overtorque-2026/)：「うっかり」ではなく、構造的にエラーが起きる
-- [カウアイ・阿蘇記事](/blog/kauai-aso-tourheli-2026/)：機体は同じでも、地形と気象が違えば結果が違う
+- [カウアイ・阿蘇記事](/blog/kauai-aso-tourheli-2026/)：同じ遊覧飛行でも、機体・地形・気象が違えば事故の形も違う
 
 サンロケの事例も、<strong>「組み合わせのリスク」</strong>として、業界全体で記憶しておきたい1件です。CENIPAの最終報告が公表されたら、また改めて整理したいと思います。
 
